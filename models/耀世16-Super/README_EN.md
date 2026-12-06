@@ -10,7 +10,8 @@
 | Known configuration | Intel Core i9-14900HX + GeForce RTX 4080 Laptop GPU (12 GB) |
 | Motherboard model | `GM6IX8B` |
 | BIOS platform / firmware prefix | `GMxIX9x` (reported System ROM ID: `GMxIX9xN`) |
-| Known BIOS versions | `N.1.10MRO09` / `N.1.11MRO10` (filename) |
+| Original installed BIOS version | `N.1.10MRO09` (version information only; no standalone package available) |
+| Archived BIOS version | `N.1.11MRO10` (filename) |
 | `N.1.10MRO09` BIOS date | 2025-01-07 (user report) |
 | EC | `unknown` |
 
@@ -18,12 +19,11 @@
 
 | Version | File | Official source |
 |---|---|---|
-| `N.1.10MRO09` | `GMxIX9xN110MRO09_CAP.EXE` (reported successful flash; not archived) | `unknown` |
 | `N.1.11MRO10` | [`GMxIX9xN111MRO10_CAP.exe`](firmware/GMxIX9xN111MRO10_CAP.exe) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxIX9xN111MRO10_CAP.EXE) |
 
 ## User reports
 
-- @Icather [test report](https://github.com/YYplus/Mechrevo-BIOS/issues/3#issuecomment-7189742406): `GM6IX8B` / ROM ID `GMxIX9xN` successfully flashed `N.1.10MRO09`; `N.1.11MRO10` not yet tested on that unit.
+- @Icather [test report](https://github.com/YYplus/Mechrevo-BIOS/issues/3#issuecomment-7189742406): the `GM6IX8B` motherboard has System ROM ID `GMxIX9xN`; `N.1.11MRO10` has not been tested on that unit. The maintainer identifies `N.1.10MRO09` as the original installed BIOS version, with no standalone package or download URL available for archiving.
 - Destroyer variant (i9-14900HX + RTX 4080): a customer-support update reportedly resolved blue-screen restarts in performance mode; reported version differs from the filename.
 
 ## Overseas references

@@ -10,7 +10,8 @@
 | 已知配置 | Intel Core i9-14900HX + GeForce RTX 4080 Laptop GPU（12 GB） |
 | 主板型号 | `GM6IX8B` |
 | BIOS 平台 / 固件前缀 | `GMxIX9x`（实测 System ROM ID：`GMxIX9xN`） |
-| 已知 BIOS 版本 | `N.1.10MRO09` / `N.1.11MRO10`（文件名） |
+| 原机 BIOS 版本 | `N.1.10MRO09`（仅版本信息，无独立固件包） |
+| 已归档 BIOS 版本 | `N.1.11MRO10`（文件名） |
 | `N.1.10MRO09` BIOS 日期 | 2025-01-07（用户报告） |
 | EC | `unknown` |
 
@@ -18,12 +19,11 @@
 
 | 版本 | 文件 | 官方来源 |
 |---|---|---|
-| `N.1.10MRO09` | `GMxIX9xN110MRO09_CAP.EXE`（用户报告实刷，尚未归档） | `unknown` |
 | `N.1.11MRO10` | [`GMxIX9xN111MRO10_CAP.exe`](firmware/GMxIX9xN111MRO10_CAP.exe) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxIX9xN111MRO10_CAP.EXE) |
 
 ## 实测与反馈
 
-- @Icather [实测反馈](https://github.com/YYplus/Mechrevo-BIOS/issues/3#issuecomment-7189742406)：`GM6IX8B` / ROM ID `GMxIX9xN` 已实刷 `N.1.10MRO09`，该设备尚未实测 `N.1.11MRO10`。
+- @Icather [实测反馈](https://github.com/YYplus/Mechrevo-BIOS/issues/3#issuecomment-7189742406)：主板 `GM6IX8B` 的 System ROM ID 为 `GMxIX9xN`，该设备尚未实测 `N.1.11MRO10`。维护者确认 `N.1.10MRO09` 为原机 BIOS 版本，无可供归档的独立文件或下载链接。
 - 毁灭者（i9-14900HX + RTX 4080）：用户反馈客服固件解决狂暴模式蓝屏重启，原帖版本与文件名不一致。
 
 ## 海外参考
