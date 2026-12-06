@@ -9,15 +9,18 @@
 | Model | Jiguang X (2024) |
 | Known BIOS platform / filename prefix | `GMxIR7x` / `GMxxQxC` |
 | Motherboard model | `unknown` |
-| Known BIOS versions | `GMxIR7x`: `N.1.06MRO14` / `N.2.02MRO23`; `GMxxQxC`: `N.1.04MRO13` |
+| Known BIOS versions | `GMxIR7x`: `N.1.05MRO09` (lead) / `N.1.06MRO14` / `N.2.02MRO23`; `GMxxQxC`: `N.1.04MRO13` |
 | EC | `unknown` |
 
 ## BIOS
 
 | Platform / filename prefix | Version | File | Official source |
 |---|---|---|---|
+| `GMxIR7x` | `N.1.05MRO09` | `GMxIR7xN105MRO09_CAP.EXE` (not archived) | [MECHREVO (reported link)](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/Test/GMxIR7xN105MRO09_CAP.EXE) |
 | `GMxIR7x` | `N.1.06MRO14` | [`GMxIR7xN106MRO14_CAP.exe`](firmware/GMxIR7xN106MRO14_CAP.exe) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/RPL_H55_8L/GMxIR7xN106MRO14_CAP.EXE) |
 | `GMxIR7x` | `N.2.02MRO23` | [`GMxIR7xN202MRO23_CAP.EXE`](firmware/GMxIR7xN202MRO23_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/RPL_H55_8L/GMxIR7xN202MRO23_CAP.EXE) |
 | `GMxxQxC` | `N.1.04MRO13` | [`GMxxQxCN104MRO13_CAP.EXE`](firmware/GMxxQxCN104MRO13_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/RPL_Refresh_10L_8LJK16PRO/GMxxQxCN104MRO13_CAP.EXE) |
 
 Contributor: @baby170303 ([#6](https://github.com/YYplus/Mechrevo-BIOS/issues/6) / [#10](https://github.com/YYplus/Mechrevo-BIOS/issues/10) / [#11](https://github.com/YYplus/Mechrevo-BIOS/issues/11)).
+
+- `N.1.05MRO09`: The MECHREVO-domain URL is reported in a [Tieba thread](https://tieba.baidu.com/p/9552813086) and a [Microsoft Q&A thread](https://learn.microsoft.com/zh-cn/answers/questions/5681124/windows11-tpm-wmi-1801). The path contains `Test`; availability, internal version and exact hardware compatibility have not been verified. A [separate forum thread](https://bbs.azurekiln.cn/forum.php?mod=viewthread&tid=56) reports the same version for Jiguang X PR and includes a comment claiming withdrawal; this does not establish the current status of the listed URL.
