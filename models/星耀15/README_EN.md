@@ -15,6 +15,6 @@
 
 | Version | File | Official source |
 |---|---|---|
-| `unknown` | `MRXY15STX111_factory.exe` (not archived) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/ODM_XY15/MRXY15STX111_factory.exe) |
+| `unknown` | [`MRXY15STX111_factory.exe`](firmware/MRXY15STX111_factory.exe) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/ODM_XY15/MRXY15STX111_factory.exe) |
 
 - [Discussion #2](https://github.com/YYplus/Mechrevo-BIOS/discussions/2): the contributor reports obtaining the BIOS URL from MECHREVO customer support on 2026-12-05. This is not the firmware release date. The filename token `STX111` is not treated as a confirmed internal BIOS version or platform identifier; package contents and actual compatibility remain unverified.

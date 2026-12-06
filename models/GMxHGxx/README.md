@@ -14,12 +14,12 @@
 
 | 版本 | 文件 | 官方来源 |
 |---|---|---|
-| `N.1.10MRO28` | [`GMxHGxxN110MRO28_CAP.EXE`](firmware/GMxHGxxN110MRO28_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxHGxxN110MRO28_CAP.EXE) / [社区 ZIP](https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip) |
-| `N.1.09MRO19` | `BIOS_N.1.09MRO19_EC_1.15.zip` （尚未归档） | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N.1.09MRO19_EC_1.15.zip) / [社区 ZIP](https://github.com/user-attachments/files/35846979/BIOS_N.1.09MRO19_EC_1.15.zip) |
+| `N.1.10MRO28` | [`GMxHGxxN110MRO28_CAP.EXE`](firmware/GMxHGxxN110MRO28_CAP.EXE) / [`GMxHGxxN110MRO28_CAP.zip`](firmware/GMxHGxxN110MRO28_CAP.zip)（社区 ZIP） | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxHGxxN110MRO28_CAP.EXE) / [社区 ZIP](https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip) |
+| `N.1.09MRO19` | [`BIOS_N.1.09MRO19_EC_1.15.zip`](firmware/BIOS_N.1.09MRO19_EC_1.15.zip) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N.1.09MRO19_EC_1.15.zip) / [社区 ZIP](https://github.com/user-attachments/files/35846979/BIOS_N.1.09MRO19_EC_1.15.zip) |
 | `N.1.08MRO50` | `GMxHGxxN108MRO50_CAP.EXE` （尚未归档） | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN108MRO50_CAP.EXE) / [社区 ZIP](https://github.com/user-attachments/files/35846947/GMxHGxxN108MRO50_CAP.zip) |
-| `N.1.07MRO12` | `GMxHGxxN107MRO12_CAP.EXE` （尚未归档） | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN107MRO12_CAP.EXE) / [社区 ZIP](https://github.com/user-attachments/files/35846994/GMxHGxxN107MRO12_CAP.zip) |
+| `N.1.07MRO12` | [`GMxHGxxN107MRO12_CAP.zip`](firmware/GMxHGxxN107MRO12_CAP.zip)（社区 ZIP；官方 EXE 尚未归档） | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN107MRO12_CAP.EXE) / [社区 ZIP](https://github.com/user-attachments/files/35846994/GMxHGxxN107MRO12_CAP.zip) |
 
-- [Discussion #2](https://github.com/YYplus/Mechrevo-BIOS/discussions/2)：三个早期版本由社区针对 2024 款翼龙 15 Pro 提供，尚未独立确认其对蛟龙 16S 的兼容性。EC 1.15 来自 N.1.09MRO19 压缩包文件名标注，包内内容及配套关系尚未独立验证。社区 ZIP 为备用下载链接，未验证与官方原包内容一致。
+- [Discussion #2](https://github.com/YYplus/Mechrevo-BIOS/discussions/2)：三个早期版本由社区针对 2024 款翼龙 15 Pro 提供，尚未独立确认其对蛟龙 16S 的兼容性。EC 1.15 来自 N.1.09MRO19 压缩包文件名标注，包内内容及配套关系尚未独立验证。已上传的社区 ZIP 按原文件保留，尚未与官方包内容进行比较。N.1.10MRO28 官方 EXE 仍为主归档，另存投稿 ZIP，暂不认定二者内容一致。
 
 ## 海外参考
 

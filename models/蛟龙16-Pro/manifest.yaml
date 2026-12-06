@@ -92,14 +92,13 @@ firmware:
     version: N.1.40MRO57
     release_date: unknown
     original_filename: X6FR55xxN140MRO57_CAP.EXE
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/X6FR55xxN140MRO57_CAP.EXE
+    file_size: 10058624
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/X6FR55xxN140MRO57_CAP.EXE"
     status:
-      - official
       - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Reported in https://github.com/YYplus/Mechrevo-BIOS/discussions/2 for the 2025 Jiaolong 16 Pro with Ryzen 9 9955HX + RTX 5070 Ti and platform X6FR55xx. Version taken from the official URL filename. Contributor suggests this is the latest version; download availability, internal metadata, latest-release status and actual flashing compatibility are unverified."
+    notes: "Reported in https://github.com/YYplus/Mechrevo-BIOS/discussions/2 for the 2025 Jiaolong 16 Pro with Ryzen 9 9955HX + RTX 5070 Ti and platform X6FR55xx. Version from official URL filename. Original named EXE uploaded by the maintainer and archived; equivalence to the vendor download, internal metadata, latest-release status and actual flashing compatibility remain unverified."
