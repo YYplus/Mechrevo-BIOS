@@ -8,7 +8,7 @@ Three hardware variants are currently recorded for the Yaoshi 15 Pro:
 
 | Hardware variant | BIOS platform / motherboard | BIOS | EC |
 |---|---|---|---|
-| 255H | `X6AR45xU` | `N.1.15MRO10` | `1.09` |
+| 255H | `X6AR45xU` | `N.1.15MRO10` | `1.09` (no standalone EC firmware file) |
 | 155H | `XxMT4xxx` | `N.1.07MRO12` | `unknown` |
 | i7-14650HX | `GM5IX0A` (motherboard) | `N.1.07MRO15` (tested) | `unknown` |
 

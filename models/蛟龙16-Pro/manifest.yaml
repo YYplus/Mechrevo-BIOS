@@ -24,16 +24,16 @@ firmware:
     version: MRID6_23_V40
     release_date: unknown
     original_filename: MRID6_23_V40.exe
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/MRID6_23_V40.exe
+    file_size: 9948605
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2023/JL16Pro/MRID6_23_V40.exe"
     status:
-      - official
+      - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "MECHREVO support-provided BIOS for 2023 Jiaolong 16 Pro, Ryzen 9 7945HX + RTX 4060; first reboot after update reported to take longer than usual, subsequent reboots normal."
+    notes: "MECHREVO support-provided BIOS for 2023 Jiaolong 16 Pro, Ryzen 9 7945HX + RTX 4060; first reboot after update reported to take longer than usual, subsequent reboots normal. Original named EXE uploaded by the maintainer and archived without modification; equivalence to the vendor download and internal firmware metadata have not been independently verified."
 
   - type: BIOS
     variant: X6DR5xxK
@@ -75,16 +75,16 @@ firmware:
     version: N.1.39MRO55
     release_date: unknown
     original_filename: X6FR55xxN139MRO55_CAP.EXE
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/X6FR55xxN139MRO55_CAP.EXE
+    file_size: 10059024
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2025/TBIOS/X6FR55xxN139MRO55_CAP.EXE"
     status:
-      - official
+      - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "2025 Jiaolong 16 Pro; public launch configurations include Ryzen 9 9955HX + GeForce RTX 5070 Ti. Platform applicability should be determined by X6FR55xx rather than GPU configuration alone."
+    notes: "2025 Jiaolong 16 Pro; public launch configurations include Ryzen 9 9955HX + GeForce RTX 5070 Ti. Platform applicability should be determined by X6FR55xx rather than GPU configuration alone. Original named EXE uploaded by the maintainer and archived without modification; equivalence to the vendor download and internal firmware metadata have not been independently verified."
 
   - type: BIOS
     variant: "2025 / X6FR55xx"

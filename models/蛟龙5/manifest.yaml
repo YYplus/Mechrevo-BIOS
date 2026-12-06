@@ -12,13 +12,13 @@ firmware:
     version: unknown
     release_date: unknown
     original_filename: AfuWin64Cap124.zip
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/AfuWin64Cap124.zip
+    file_size: 9104039
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/AfuWin64Cap124.zip"
     status:
-      - official
+      - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Contributor confirms this official ZIP includes a BIOS for MECHREVO Jiaolong 5. Exact BIOS version/platform not verified; file not yet archived."
+    notes: "Contributor confirms this official ZIP includes a BIOS for MECHREVO Jiaolong 5. Exact BIOS version/platform not verified; file archived. Original named file uploaded by the maintainer and archived without modification; not independently compared with the vendor download."

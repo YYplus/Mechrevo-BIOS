@@ -15,4 +15,4 @@
 
 | 版本 | 官方 ZIP 文件 | 官方来源 |
 |---|---|---|
-| 未确认 | `AfuWin64Cap124.zip`（尚未归档） | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/AfuWin64Cap124.zip) |
+| 未确认 | [`AfuWin64Cap124.zip`](firmware/AfuWin64Cap124.zip) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/AfuWin64Cap124.zip) |

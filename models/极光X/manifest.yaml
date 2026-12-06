@@ -20,17 +20,16 @@ firmware:
     version: N.1.05MRO09
     release_date: unknown
     original_filename: GMxIR7xN105MRO09_CAP.EXE
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/GMxIR7xN105MRO09_CAP.EXE
+    file_size: 10864960
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/Test/GMxIR7xN105MRO09_CAP.EXE"
     status:
-      - official
       - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "MECHREVO-domain URL reported for Jiguang X in https://tieba.baidu.com/p/9552813086 and https://learn.microsoft.com/zh-cn/answers/questions/5681124/windows11-tpm-wmi-1801. Version and platform prefix from filename. URL path contains Test; download availability, internal metadata and exact hardware compatibility unverified. A separate forum thread (https://bbs.azurekiln.cn/forum.php?mod=viewthread&tid=56) reports the same version for Jiguang X PR and includes a claim of withdrawal; current status of this URL unknown."
+    notes: "MECHREVO-domain URL reported for Jiguang X in https://tieba.baidu.com/p/9552813086 and https://learn.microsoft.com/zh-cn/answers/questions/5681124/windows11-tpm-wmi-1801. Version and platform prefix from filename. URL path contains Test; internal metadata and exact hardware compatibility unverified. A separate forum thread (https://bbs.azurekiln.cn/forum.php?mod=viewthread&tid=56) reports the same version for Jiguang X PR and includes a claim of withdrawal; current status of this URL unknown. Original named file uploaded by the maintainer and archived without modification; not independently compared with the vendor download."
 
   - type: BIOS
     variant: GMxIR7x

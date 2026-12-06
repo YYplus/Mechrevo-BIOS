@@ -16,16 +16,16 @@ firmware:
     version: N.1.26MRO24
     release_date: unknown
     original_filename: BIOS_N1.26MRO24.zip
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/BIOS_N1.26MRO24.zip
+    file_size: 8953850
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N1.26MRO24.zip"
     status:
-      - official
+      - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Version from official ZIP filename. BIOS platform unknown; original ZIP not yet archived."
+    notes: "Version from official ZIP filename. BIOS platform unknown; original ZIP archived. Original named file uploaded by the maintainer and archived without modification; not independently compared with the vendor download."
 
   - type: BIOS
     variant: Ryzen 7 7735H (community-reported)
@@ -33,17 +33,16 @@ firmware:
     version: N.1.26MRO24
     release_date: unknown
     original_filename: BIOS_N1.26MRO24_EC_1.33.zip
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/BIOS_N1.26MRO24_EC_1.33.zip
+    file_size: 8953850
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N1.26MRO24_EC_1.33.zip"
     status:
-      - official
       - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Download availability, contents and exact compatibility unverified. Filename indicates EC 1.33; actual EC contents and pairing unverified. Kept separate from the existing BIOS_N1.26MRO24.zip lead; relationship unknown."
+    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Contents and exact compatibility unverified. Filename indicates EC 1.33; actual EC contents and pairing unverified. Kept separate from the existing BIOS_N1.26MRO24.zip lead; relationship unknown. Original named file uploaded by the maintainer and archived without modification; not independently compared with the vendor download."
 
   - type: BIOS
     variant: Ryzen 7 7735H (community-reported)
@@ -51,17 +50,16 @@ firmware:
     version: N.1.24MRO60
     release_date: unknown
     original_filename: GMxBGxxN124MRO60.BIN_CAP.EXE
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/GMxBGxxN124MRO60.BIN_CAP.EXE
+    file_size: 9730656
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BG/GMxBGxxN124MRO60.BIN_CAP.EXE"
     status:
-      - official
       - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Download availability, contents and exact compatibility unverified."
+    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Contents and exact compatibility unverified. Original named file uploaded by the maintainer and archived without modification; not independently compared with the vendor download."
 
   - type: BIOS
     variant: Ryzen 7 7735H (community-reported)
@@ -69,17 +67,16 @@ firmware:
     version: N.1.21MRO18
     release_date: unknown
     original_filename: BIOS_N1.21MRO18_EC_1.29.zip
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/BIOS_N1.21MRO18_EC_1.29.zip
+    file_size: 8957002
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2023/JL16K-746Q0/BIOS_N1.21MRO18_EC_1.29.zip"
     status:
-      - official
       - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Download availability, contents and exact compatibility unverified. Filename indicates EC 1.29; actual EC contents and pairing unverified."
+    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Contents and exact compatibility unverified. Filename indicates EC 1.29; actual EC contents and pairing unverified. Original named file uploaded by the maintainer and archived without modification; not independently compared with the vendor download."
 
   - type: BIOS
     variant: Ryzen 7 7735H (community-reported)
@@ -87,17 +84,16 @@ firmware:
     version: N.1.19MRO15
     release_date: unknown
     original_filename: N119MRO15.zip
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/N119MRO15.zip
+    file_size: 8956212
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/N119MRO15.zip"
     status:
-      - official
       - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Download availability, contents and exact compatibility unverified."
+    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Contents and exact compatibility unverified. Original named file uploaded by the maintainer and archived without modification; not independently compared with the vendor download."
 
   - type: BIOS
     variant: Ryzen 7 7735H (community-reported)
@@ -105,17 +101,16 @@ firmware:
     version: N.1.12MRO11
     release_date: unknown
     original_filename: BIOS_N1.12MRO11.zip
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/BIOS_N1.12MRO11.zip
+    file_size: 8947261
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/BIOS_N1.12MRO11.zip"
     status:
-      - official
       - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Download availability, contents and exact compatibility unverified."
+    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Contents and exact compatibility unverified. Original named file uploaded by the maintainer and archived without modification; not independently compared with the vendor download."
 
   - type: BIOS
     variant: Ryzen 7 7735H (community-reported)
@@ -123,14 +118,13 @@ firmware:
     version: N.1.11MRO09
     release_date: unknown
     original_filename: BIOS_N1.11MRO09.zip
-    binary_path: unknown
-    file_size: unknown
-    source_type: official
+    binary_path: firmware/BIOS_N1.11MRO09.zip
+    file_size: 8953855
+    source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/BIOS_N1.11MRO09.zip"
     status:
-      - official
       - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Download availability, contents and exact compatibility unverified."
+    notes: "MECHREVO-domain URL and version reported for the Ryzen 7 7735H Jiaolong 16K in a community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25); GMxBGxx family is community-reported, not independently confirmed. The report warns against use on the 7435H variant. Contents and exact compatibility unverified. Original named file uploaded by the maintainer and archived without modification; not independently compared with the vendor download."

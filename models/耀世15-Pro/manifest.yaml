@@ -84,4 +84,4 @@ firmware:
     paired_ec: null
     paired_bios:
       - N.1.15MRO10
-    notes: ""
+    notes: "Paired EC version observed on the 255H variant with BIOS N.1.15MRO10. The maintainer confirms that there is no standalone EC firmware file; this is a version-only record."
