@@ -25,4 +25,58 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Applicable to MECHREVO 翼龙 15 Pro (2024) and 蛟龙 16S."
+    notes: "Applicable to MECHREVO 翼龙 15 Pro (2024) and 蛟龙 16S. Alternate community ZIP from https://github.com/YYplus/Mechrevo-BIOS/discussions/2: https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip. Contents not compared with the archived original EXE."
+
+  - type: BIOS
+    variant: "翼龙 15 Pro (2024)"
+    platform: GMxHGxx
+    version: N.1.09MRO19
+    release_date: unknown
+    original_filename: BIOS_N.1.09MRO19_EC_1.15.zip
+    binary_path: unknown
+    file_size: unknown
+    source_type: official
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N.1.09MRO19_EC_1.15.zip"
+    status:
+      - official
+      - unverified
+    tested_on: unknown
+    paired_ec: "1.15"
+    paired_bios: null
+    notes: "Earlier BIOS for Yilong 15 Pro (2024), reported in https://github.com/YYplus/Mechrevo-BIOS/discussions/2; official-domain URL and alternate community ZIP: https://github.com/user-attachments/files/35846979/BIOS_N.1.09MRO19_EC_1.15.zip. Original binary not obtained; ZIP contents, internal metadata and compatibility with Jiaolong 16S are unverified. EC 1.15 is indicated by the ZIP filename only; pairing and contents have not been independently confirmed."
+
+  - type: BIOS
+    variant: "翼龙 15 Pro (2024)"
+    platform: GMxHGxx
+    version: N.1.08MRO50
+    release_date: unknown
+    original_filename: GMxHGxxN108MRO50_CAP.EXE
+    binary_path: unknown
+    file_size: unknown
+    source_type: official
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN108MRO50_CAP.EXE"
+    status:
+      - official
+      - unverified
+    tested_on: unknown
+    paired_ec: unknown
+    paired_bios: null
+    notes: "Earlier BIOS for Yilong 15 Pro (2024), reported in https://github.com/YYplus/Mechrevo-BIOS/discussions/2; official-domain URL and alternate community ZIP: https://github.com/user-attachments/files/35846947/GMxHGxxN108MRO50_CAP.zip. Original binary not obtained; ZIP contents, internal metadata and compatibility with Jiaolong 16S are unverified."
+
+  - type: BIOS
+    variant: "翼龙 15 Pro (2024)"
+    platform: GMxHGxx
+    version: N.1.07MRO12
+    release_date: unknown
+    original_filename: GMxHGxxN107MRO12_CAP.EXE
+    binary_path: unknown
+    file_size: unknown
+    source_type: official
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN107MRO12_CAP.EXE"
+    status:
+      - official
+      - unverified
+    tested_on: unknown
+    paired_ec: unknown
+    paired_bios: null
+    notes: "Earlier BIOS for Yilong 15 Pro (2024), reported in https://github.com/YYplus/Mechrevo-BIOS/discussions/2; official-domain URL and alternate community ZIP: https://github.com/user-attachments/files/35846994/GMxHGxxN107MRO12_CAP.zip. Original binary not obtained; ZIP contents, internal metadata and compatibility with Jiaolong 16S are unverified."

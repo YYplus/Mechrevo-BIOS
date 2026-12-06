@@ -8,13 +8,18 @@
 |---|---|
 | Applicable models | Yilong 15 Pro (2024), Jiaolong 16S |
 | BIOS platform | `GMxHGxx` |
-| EC | `unknown` |
+| EC | `1.15` (N.1.09MRO19 ZIP filename); otherwise `unknown` |
 
 ## BIOS
 
 | Version | File | Official source |
 |---|---|---|
-| `N.1.10MRO28` | [`GMxHGxxN110MRO28_CAP.EXE`](firmware/GMxHGxxN110MRO28_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxHGxxN110MRO28_CAP.EXE) |
+| `N.1.10MRO28` | [`GMxHGxxN110MRO28_CAP.EXE`](firmware/GMxHGxxN110MRO28_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxHGxxN110MRO28_CAP.EXE) / [community ZIP](https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip) |
+| `N.1.09MRO19` | `BIOS_N.1.09MRO19_EC_1.15.zip` (not archived) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N.1.09MRO19_EC_1.15.zip) / [community ZIP](https://github.com/user-attachments/files/35846979/BIOS_N.1.09MRO19_EC_1.15.zip) |
+| `N.1.08MRO50` | `GMxHGxxN108MRO50_CAP.EXE` (not archived) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN108MRO50_CAP.EXE) / [community ZIP](https://github.com/user-attachments/files/35846947/GMxHGxxN108MRO50_CAP.zip) |
+| `N.1.07MRO12` | `GMxHGxxN107MRO12_CAP.EXE` (not archived) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN107MRO12_CAP.EXE) / [community ZIP](https://github.com/user-attachments/files/35846994/GMxHGxxN107MRO12_CAP.zip) |
+
+- [Discussion #2](https://github.com/YYplus/Mechrevo-BIOS/discussions/2): the three earlier releases were submitted for the 2024 Yilong 15 Pro. Compatibility of those releases with Jiaolong 16S has not been independently confirmed. EC 1.15 is stated in the N.1.09MRO19 package filename; its contents and pairing have not been independently verified. The community ZIPs are alternate download links, not verified copies of the official packages.
 
 ## Overseas references
 

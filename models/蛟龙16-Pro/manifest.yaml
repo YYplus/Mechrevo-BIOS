@@ -85,3 +85,21 @@ firmware:
     paired_ec: unknown
     paired_bios: null
     notes: "2025 Jiaolong 16 Pro; public launch configurations include Ryzen 9 9955HX + GeForce RTX 5070 Ti. Platform applicability should be determined by X6FR55xx rather than GPU configuration alone."
+
+  - type: BIOS
+    variant: "2025 / X6FR55xx"
+    platform: X6FR55xx
+    version: N.1.40MRO57
+    release_date: unknown
+    original_filename: X6FR55xxN140MRO57_CAP.EXE
+    binary_path: unknown
+    file_size: unknown
+    source_type: official
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/X6FR55xxN140MRO57_CAP.EXE"
+    status:
+      - official
+      - unverified
+    tested_on: unknown
+    paired_ec: unknown
+    paired_bios: null
+    notes: "Reported in https://github.com/YYplus/Mechrevo-BIOS/discussions/2 for the 2025 Jiaolong 16 Pro with Ryzen 9 9955HX + RTX 5070 Ti and platform X6FR55xx. Version taken from the official URL filename. Contributor suggests this is the latest version; download availability, internal metadata, latest-release status and actual flashing compatibility are unverified."

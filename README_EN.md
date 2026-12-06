@@ -30,7 +30,7 @@ The following precautions and update steps are based on instructions provided by
 
 ## Indexed models
 
-Models are organized into six product series. Select a model to open its directory for firmware versions, download links, and related information.
+Models are organized into seven product series. Select a model to open its directory for firmware versions, download links, and related information.
 
 ### 01 · Wujie Series
 
@@ -65,6 +65,12 @@ Models are organized into six product series. Select a model to open its directo
 ### 06 · Jiguang Series
 
 [Jiguang X](models/极光X/), [Jiguang Pro](models/极光-Pro/), [Jiguang X Pro](models/XxRPxxxx/)
+
+---
+
+### 07 · Xingyao Series
+
+[Xingyao 15 (AI 9 H 365)](models/星耀15/)
 
 ## Repository layout
 
