@@ -24,6 +24,7 @@
 
 - 255H：`$FID` = `X6AR45xUNd`。
 - i7-14650HX（`GM5IX0A`）：使用耀世 16 Pro 固件从 `N.1.07MRO13` 升级至 `N.1.07MRO15` 成功（用户反馈）。
+- 历史版本线索：[`GMxIX7xN107MRO13_CAP.EXE`](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/GMxIX7xN107MRO13_CAP.EXE) 已在[耀世 16 Pro 固件记录](../耀世16-Pro/README.md)中收录。原机版本相同不代表该下载包已在 `GM5IX0A` 上实测，不将其列为已验证的共用固件。
 
 ## 海外参考
 

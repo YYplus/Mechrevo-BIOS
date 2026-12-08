@@ -24,6 +24,7 @@ Three hardware variants are currently recorded for the Yaoshi 15 Pro:
 
 - 255H: `$FID` = `X6AR45xUNd`.
 - i7-14650HX (`GM5IX0A`): successfully updated from `N.1.07MRO13` to `N.1.07MRO15` using the Yaoshi 16 Pro package (user report).
+- Historical firmware lead: [`GMxIX7xN107MRO13_CAP.EXE`](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/GMxIX7xN107MRO13_CAP.EXE) is indexed in the [Yaoshi 16 Pro firmware records](../耀世16-Pro/README_EN.md). The matching installed version does not establish that this package has been tested on `GM5IX0A`; it is not listed as verified shared firmware.
 
 ## Overseas references
 

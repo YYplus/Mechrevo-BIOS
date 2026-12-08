@@ -19,6 +19,9 @@
 | Version | File | Official source |
 |---|---|---|
 | `N.1.07MRO15` | [`GMxIX7xN107MRO15_CAP.EXE`](firmware/GMxIX7xN107MRO15_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxIX7xN107MRO15_CAP.EXE) |
+| `N.1.07MRO13` | [`GMxIX7xN107MRO13_CAP.exe`](firmware/GMxIX7xN107MRO13_CAP.exe) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/GMxIX7xN107MRO13_CAP.EXE) |
+
+- `N.1.07MRO13`: MECHREVO-domain URL and firmware file supplied by the maintainer, indexed under the `GMxIX7x` filename prefix. The original filename, including extension case, is preserved. Internal version, equivalence to the vendor download and exact model compatibility have not been independently verified.
 
 ## User reports
 

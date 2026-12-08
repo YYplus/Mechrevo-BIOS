@@ -31,7 +31,7 @@ firmware:
     tested_on: "User report: Yaoshi 15 Pro, Intel Core i7-14650HX, motherboard GM5IX0A; successfully updated from N.1.07MRO13 using the Yaoshi 16 Pro package."
     paired_ec: unknown
     paired_bios: null
-    notes: "Same original EXE is archived at models/耀世16-Pro/firmware/GMxIX7xN107MRO15_CAP.EXE; not duplicated. Motherboard GM5IX0A; shared BIOS compatibility reported."
+    notes: "Same original EXE is archived at models/耀世16-Pro/firmware/GMxIX7xN107MRO15_CAP.EXE; not duplicated. Motherboard GM5IX0A; shared BIOS compatibility reported for N.1.07MRO15. Historical N.1.07MRO13 firmware URL supplied by the maintainer: https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/GMxIX7xN107MRO13_CAP.EXE. See models/耀世16-Pro/manifest.yaml for the separate unverified lead; the matching installed version is not evidence that this download package has been tested on GM5IX0A."
 
   - type: BIOS
     variant: 255H

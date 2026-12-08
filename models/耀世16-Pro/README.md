@@ -19,6 +19,9 @@
 | 版本 | 文件 | 官方来源 |
 |---|---|---|
 | `N.1.07MRO15` | [`GMxIX7xN107MRO15_CAP.EXE`](firmware/GMxIX7xN107MRO15_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxIX7xN107MRO15_CAP.EXE) |
+| `N.1.07MRO13` | [`GMxIX7xN107MRO13_CAP.exe`](firmware/GMxIX7xN107MRO13_CAP.exe) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/GMxIX7xN107MRO13_CAP.EXE) |
+
+- `N.1.07MRO13`：维护者提供官方域名链接及固件文件，按 `GMxIX7x` 文件名前缀归档，原始文件名（包括扩展名大小写）保留。内部版本、与官方下载文件的一致性及具体机型兼容性尚未独立验证。
 
 ## 实测与反馈
 
