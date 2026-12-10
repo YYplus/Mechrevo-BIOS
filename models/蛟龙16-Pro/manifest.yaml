@@ -75,8 +75,8 @@ firmware:
     version: N.1.16MRO14
     release_date: unknown
     original_filename: X6DR5xxKN116MRO14_CAP.zip
-    binary_path: unknown
-    file_size: unknown
+    binary_path: firmware/X6DR5xxKN116MRO14_CAP.zip
+    file_size: 8809646
     source_type: user-provided
     source_url: "https://github.com/user-attachments/files/36099525/X6DR5xxKN116MRO14_CAP.zip"
     status:
@@ -84,7 +84,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Contributor reports this is a previously saved factory BIOS for the 2025 Jiaolong 16 Pro with Ryzen 9 8945HX + GeForce RTX 5070 Ti (X6DR5xxK). Original official download URL unknown; source_url is the supplied community attachment, not an official vendor URL. Version indicated by ZIP filename. ZIP not yet archived in the repository. Package contents, internal version, release date, EC pairing and actual flashing compatibility not independently verified."
+    notes: "Contributor reports this is a previously saved factory BIOS for the 2025 Jiaolong 16 Pro with Ryzen 9 8945HX + GeForce RTX 5070 Ti (X6DR5xxK). Original official download URL unknown; source_url is the supplied community attachment, not an official vendor URL. Version indicated by ZIP filename. Original submitted ZIP archived without modification. Package contents, internal version, release date, EC pairing and actual flashing compatibility not independently verified."
 
   - type: BIOS
     variant: "2025 / X6FR55xx"
