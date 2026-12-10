@@ -17,6 +17,7 @@
 | `MRID6-23` (2023) | `MRID6_23_V40` | [`MRID6_23_V40.exe`](firmware/MRID6_23_V40.exe) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2023/JL16Pro/MRID6_23_V40.exe) |
 | `X6DR5xxK` | `N.1.49MRO58` | [`X6DR5xxKN149MRO58_CAP.EXE`](firmware/X6DR5xxKN149MRO58_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_AMDDragon/X6DR5xxKN149MRO58_CAP.EXE) |
 | `X6DR5xxK` | `N.1.40MRO56` | [`X6DR5xxKN140MRO56_CAP.EXE`](firmware/X6DR5xxKN140MRO56_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/X6DR5xxKN140MRO56_CAP.EXE) |
+| `X6DR5xxK` | `N.1.16MRO14` | `X6DR5xxKN116MRO14_CAP.zip` (not archived) | `unknown`; [community ZIP](https://github.com/user-attachments/files/36099525/X6DR5xxKN116MRO14_CAP.zip) |
 | `X6FR55xx` | `N.1.40MRO57` | [`X6FR55xxN140MRO57_CAP.EXE`](firmware/X6FR55xxN140MRO57_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/X6FR55xxN140MRO57_CAP.EXE) |
 | `X6FR55xx` | `N.1.39MRO55` | [`X6FR55xxN139MRO55_CAP.EXE`](firmware/X6FR55xxN139MRO55_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2025/TBIOS/X6FR55xxN139MRO55_CAP.EXE) |
 
@@ -26,6 +27,8 @@
 - `N.1.49MRO58`: Control Center update reported by @Blackstone234 ([Issue #1](https://github.com/YYplus/Mechrevo-BIOS/issues/1#issuecomment-6741848173)).
 
 - `N.1.40MRO57`: [Discussion #2](https://github.com/YYplus/Mechrevo-BIOS/discussions/2) reports this newer BIOS lead for the 2025 Jiaolong 16 Pro (Ryzen 9 9955HX + RTX 5070 Ti, `X6FR55xx`). Whether this is the latest release and actual compatibility remain unverified.
+
+- `N.1.16MRO14`: reported by the contributor as a previously saved factory BIOS for the 2025 Jiaolong 16 Pro (Ryzen 9 8945HX + RTX 5070 Ti, `X6DR5xxK`). The original official download URL is no longer available to the contributor. Version is indicated by the ZIP filename; release date, package contents, EC pairing and actual flashing compatibility have not been independently verified. The community ZIP attachment URL is retained; the original file has not yet been added to the repository.
 
 ## Overseas references
 

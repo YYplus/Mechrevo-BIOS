@@ -17,6 +17,7 @@
 | `MRID6-23`（2023） | `MRID6_23_V40` | [`MRID6_23_V40.exe`](firmware/MRID6_23_V40.exe) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2023/JL16Pro/MRID6_23_V40.exe) |
 | `X6DR5xxK` | `N.1.49MRO58` | [`X6DR5xxKN149MRO58_CAP.EXE`](firmware/X6DR5xxKN149MRO58_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_AMDDragon/X6DR5xxKN149MRO58_CAP.EXE) |
 | `X6DR5xxK` | `N.1.40MRO56` | [`X6DR5xxKN140MRO56_CAP.EXE`](firmware/X6DR5xxKN140MRO56_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/X6DR5xxKN140MRO56_CAP.EXE) |
+| `X6DR5xxK` | `N.1.16MRO14` | `X6DR5xxKN116MRO14_CAP.zip`（尚未归档） | `unknown`；[社区 ZIP](https://github.com/user-attachments/files/36099525/X6DR5xxKN116MRO14_CAP.zip) |
 | `X6FR55xx` | `N.1.40MRO57` | [`X6FR55xxN140MRO57_CAP.EXE`](firmware/X6FR55xxN140MRO57_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/X6FR55xxN140MRO57_CAP.EXE) |
 | `X6FR55xx` | `N.1.39MRO55` | [`X6FR55xxN139MRO55_CAP.EXE`](firmware/X6FR55xxN139MRO55_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2025/TBIOS/X6FR55xxN139MRO55_CAP.EXE) |
 
@@ -26,6 +27,8 @@
 - `N.1.49MRO58`：@Blackstone234 提供控制中心推送记录（[Issue #1](https://github.com/YYplus/Mechrevo-BIOS/issues/1#issuecomment-6741848173)）。
 
 - `N.1.40MRO57`：[Discussion #2](https://github.com/YYplus/Mechrevo-BIOS/discussions/2) 提供的 2025 款蛟龙 16 Pro（Ryzen 9 9955HX + RTX 5070 Ti，`X6FR55xx`）较新版本线索，是否为官方最新版本及实际兼容性尚未验证。
+
+- `N.1.16MRO14`：投稿者称为 2025 款蛟龙 16 Pro（Ryzen 9 8945HX + RTX 5070 Ti，`X6DR5xxK`）此前保存的出厂 BIOS 固件，官方原始下载地址已无法提供。版本号来自 ZIP 文件名，发布日期、包内信息、EC 配套及实际刷写兼容性尚未独立验证。目前仅保留社区 ZIP 附件地址，仓库尚未取得原文件。
 
 ## 海外参考
 
