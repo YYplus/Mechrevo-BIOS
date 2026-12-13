@@ -1,9 +1,12 @@
 name: Validate repository
 
 on:
+  # Validate after metadata organization, not during binary-only uploads.
   push:
     paths:
-      - "models/**"
+      - "models/**/manifest.yaml"
+      - "models/**/README.md"
+      - "models/**/README_EN.md"
       - "tools/validate/**"
       - ".github/workflows/validate-manifests.yml"
   pull_request:
@@ -11,6 +14,8 @@ on:
       - "models/**"
       - "tools/validate/**"
       - ".github/workflows/validate-manifests.yml"
+
+  workflow_dispatch:
 
 permissions:
   contents: read
