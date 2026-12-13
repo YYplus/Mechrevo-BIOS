@@ -34,7 +34,7 @@
 
 ### 01 · 无界系列
 
-[无界 14XA / 无界 14X（AMD 8845HS 版本）](models/无界14XA-8845HS/)
+[无界 14XA / 无界 14X（AMD 8845HS 版本）](models/无界14XA-8845HS/)、[无界 15X Pro 暴风雪（AI 9 H 365）](models/无界15X-Pro-AI9H365/)
 
 ---
 

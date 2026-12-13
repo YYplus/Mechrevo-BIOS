@@ -1,0 +1,31 @@
+schema_version: 1
+
+manufacturer: MECHREVO
+model: "无界 15X Pro"
+model_aliases:
+  - 无界15XPro
+  - 无界15XPro暴风雪
+platform: unknown
+chassis: unknown
+variants:
+  - name: "暴风雪 / AI 9 H 365"
+    platform: unknown
+
+firmware:
+  - type: BIOS
+    variant: "暴风雪 / AI 9 H 365"
+    platform: unknown
+    version: N.1.21MRO34
+    release_date: unknown
+    original_filename: XxSP4xxxN121MRO34_CAP.EXE
+    binary_path: unknown
+    file_size: unknown
+    source_type: official
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/AMD_UMA/XxSP4xxxN121MRO34_CAP.EXE"
+    status:
+      - official
+      - unverified
+    tested_on: unknown
+    paired_ec: unknown
+    paired_bios: null
+    notes: "Community submission relayed by the maintainer; contributor reports obtaining the MECHREVO-domain link from JD.com customer support. Reported configuration: 无界15XPro暴风雪AI9H365 32/1T/2.5K/120Hz/IR/白. Version N.1.21MRO34 from the submission; XxSP4xxx is the filename prefix, not an independently confirmed platform or motherboard ID. Original file not obtained; download availability unverified. Release date, internal metadata, EC pairing and actual flashing compatibility unverified."

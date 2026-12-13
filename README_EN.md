@@ -34,7 +34,7 @@ Models are organized into seven product series. Select a model to open its direc
 
 ### 01 · Wujie Series
 
-[Wujie 14XA / Wujie 14X (AMD 8845HS variant)](models/无界14XA-8845HS/)
+[Wujie 14XA / Wujie 14X (AMD 8845HS variant)](models/无界14XA-8845HS/), [Wujie 15X Pro Blizzard (AI 9 H 365)](models/无界15X-Pro-AI9H365/)
 
 ---
 
