@@ -5,16 +5,16 @@ model: "无界 15X Pro"
 model_aliases:
   - 无界15XPro
   - 无界15XPro暴风雪
-platform: unknown
+platform: X5SP4NAG
 chassis: unknown
 variants:
   - name: "暴风雪 / AI 9 H 365"
-    platform: unknown
+    platform: X5SP4NAG
 
 firmware:
   - type: BIOS
     variant: "暴风雪 / AI 9 H 365"
-    platform: unknown
+    platform: X5SP4NAG
     version: N.1.21MRO34
     release_date: unknown
     original_filename: XxSP4xxxN121MRO34_CAP.EXE
@@ -25,6 +25,6 @@ firmware:
     status:
       - unverified
     tested_on: unknown
-    paired_ec: unknown
+    paired_ec: "1.33"
     paired_bios: null
-    notes: "Community submission by @Young-Lord in https://github.com/YYplus/Mechrevo-BIOS/issues/1#issuecomment-7666038143; contributor reports obtaining the MECHREVO-domain link from JD.com customer support. Reported configuration: 无界15XPro暴风雪AI9H365 32/1T/2.5K/120Hz/IR/白. Version N.1.21MRO34 from the submission; XxSP4xxx is the filename prefix, not an independently confirmed platform or motherboard ID. Original named EXE uploaded by the maintainer and archived without modification; equivalence to the vendor download unverified. Release date, internal metadata, EC pairing and actual flashing compatibility unverified."
+    notes: "Community submission by @Young-Lord in https://github.com/YYplus/Mechrevo-BIOS/issues/1#issuecomment-7666038143; contributor reports obtaining the MECHREVO-domain link from JD.com customer support. Reported configuration: 无界15XPro暴风雪AI9H365 32/1T/2.5K/120Hz/IR/白. Version N.1.21MRO34 from the submission; XxSP4xxx is the filename prefix. Platform field records X5SP4NAG from the contributor-reported device identifier, not a separately verified firmware platform. Original named EXE uploaded by the maintainer and archived without modification; equivalence to the vendor download unverified. Follow-up by @Young-Lord (https://github.com/YYplus/Mechrevo-BIOS/issues/1#issuecomment-7688698802) reports device identifier MECHREVO WUJIE Series-X5SP4NAG, paired EC 1.33 and BIOS date 03/04/2026 (verbatim; date format unconfirmed, not a release date). No standalone EC package supplied. Release date, internal metadata, EC pairing and actual flashing compatibility unverified."

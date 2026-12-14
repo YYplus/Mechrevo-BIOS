@@ -84,3 +84,21 @@ firmware:
     paired_ec: unknown
     paired_bios: null
     notes: "Reported by @baby170303 in Issue #10 (https://github.com/YYplus/Mechrevo-BIOS/issues/10) for Jiguang X (2024), platform GMxxQxC. Original binary archived; internal metadata, exact hardware variant and flashing compatibility are unverified."
+
+  - type: BIOS
+    variant: GMxxQxC
+    platform: GMxxQxC
+    version: N.1.04MRO11
+    release_date: unknown
+    original_filename: N.1.04MRO11_EC_1.19.zip
+    binary_path: unknown
+    file_size: unknown
+    source_type: official
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/N.1.04MRO11_EC_1.19.zip"
+    status:
+      - official
+      - unverified
+    tested_on: unknown
+    paired_ec: "1.19"
+    paired_bios: null
+    notes: "Reported by @pmyy-wt in Issue #12 (https://github.com/YYplus/Mechrevo-BIOS/issues/12) for Jiguang X (2024), platform GMxxQxC. Contributor reports paired EC 1.19 and BIOS filename GMxxQxCN104MRO11_CAP.EXE. The MECHREVO-domain URL points to the complete ZIP package, so original_filename records that ZIP, not the reported inner EXE. Original ZIP not obtained; download availability, package contents, EC pairing, release date and flashing compatibility not independently verified."
