@@ -1,6 +1,6 @@
 # AI Agent Instructions — MECHREVO BIOS / EC Archive
 
-This file is for AI coding agents and automated contributors working in this repository. Follow it together with the existing repository documentation. These instructions do not replace the README, contribution guide, firmware policy, naming rules, or metadata documentation.
+This file is for AI assistants helping users find firmware information or contribute to this repository. It describes the archive and general contribution rules, not the maintainers' internal procedures. Follow it together with the existing repository documentation. These instructions do not replace the README, contribution guide, firmware policy, naming rules, or metadata documentation.
 
 ## 1. Project purpose and scope
 
@@ -23,10 +23,12 @@ Before changing firmware records or model structure, read the relevant files:
 
 Do not assume that an earlier chat, an issue title, a filename, or a model-family name contains all the current repository details. Inspect the current files and directory structure first.
 
-## 3. Pull request workflow
+## 3. Contribution channels and pull request workflow
 
-- For maintenance tasks requested directly by the repository owner, edit the existing files and commit directly to `main`. Do not create a feature branch or PR unless the owner specifically asks for one.
-- External contributors should use a dedicated feature branch and submit a PR to `main`.
+- Use [GitHub Discussions](https://github.com/YYplus/Mechrevo-BIOS/discussions) for new BIOS / EC leads, download links, historical firmware backups, model information, and supplementary firmware evidence. Do not open an Issue merely to submit firmware information.
+- Reserve Issues for repository problems, such as broken links, incorrect archive records, or validation bugs. Existing Issues may still be referenced as historical evidence.
+- A firmware submission needs only the MECHREVO model name and a firmware download link or file. Additional details are welcome but optional. Do not require a PR, a complete metadata record, or verification before a user can share a lead in Discussions.
+- If contributing files or changes directly, use a dedicated feature branch (in a fork when necessary) and submit a PR to `main`. Do not assume write or maintainer permissions, and do not push directly to `main` without the repository owner's explicit authorization.
 - Do not force-push, rewrite history, or delete branches unless the repository owner explicitly requests it.
 - Keep each PR focused on one coherent task. Avoid bundling unrelated model updates, documentation redesigns, cleanup, or formatting changes.
 - Before editing, inspect the current branch and working tree. Do not overwrite changes made by the repository owner or another contributor.
@@ -67,6 +69,8 @@ Do not add empty checklist sections or ask submitters to provide information tha
 - Preserve the actual downloaded or supplied original filename exactly, including extension case. A download URL's filename may differ in capitalization from the downloaded file; keep the URL unchanged and do not rename the file to match it. Do not rename, repack, patch, edit, strip, or otherwise modify BIOS / EC binaries.
 - When the original firmware file is supplied and can be added to the repository, include the binary itself rather than recording only a download URL. If the file is unavailable or cannot be committed, record the source URL and clearly leave the archive path unavailable.
 - Keep the original vendor download URL in `manifest.yaml` and the model README whenever it is known.
+- Historical factory firmware and other community-preserved firmware are welcome even if the original vendor URL is no longer available. Record the actual community source or attachment URL when known, mark the vendor URL as unknown in the notes, and use `user-provided` for community-supplied files. Do not describe them as independently verified official downloads.
+- Preserve an original vendor or contributor ZIP containing BIOS and EC files as a complete package. Do not extract, repack, or duplicate its contents for archiving. Record the original archive filename, the reported internal filenames when relevant, and the known or reported EC pairing; distinguish reported contents from inspected contents. An EC version alone is not evidence of a separate EC firmware file.
 - Do not invent firmware versions, release dates, CPU variants, motherboard IDs, platform IDs, EC pairings, file sizes, or compatibility claims.
 - Use `unknown` for unavailable scalar metadata, following the existing schema. Do not fill unknown values by guessing from a filename or from a similar-looking model.
 - A user report that a BIOS update succeeded is useful compatibility evidence, but it does not automatically prove universal compatibility across every configuration in the same product family.
@@ -80,13 +84,14 @@ Do not add empty checklist sections or ask submitters to provide information tha
 - Each model/platform entry should keep its model README files and `manifest.yaml` consistent with the actual archived files.
 - Follow the field definitions and schema examples in `docs/metadata.md` and `models/_template/manifest.yaml`.
 - In `manifest.yaml`:
-  - `original_filename` must match the actual vendor filename.
+  - `original_filename` must match the actual archived original filename (including case), or the known source filename if the file is not archived. For a combined ZIP, use the outer package filename, not an internal executable's name.
   - `binary_path` must point to the actual file within the repository, or be `unknown` when no binary is archived.
   - `file_size` must match the actual file size in bytes, or be `unknown` when no binary is archived.
   - `source_type` should reflect the actual source, such as `official`, `user-provided`, or `unknown`.
-  - `source_url` should be the original source URL, or `unknown`.
+  - `source_url` should be the original source URL, whether a vendor download or a community attachment, or `unknown`. Preserve other relevant source links in `notes`.
   - `status` must not imply testing or verification that did not happen.
-  - `tested_on` should identify the reported/tested hardware configuration when known; otherwise use `unknown`.
+  - `tested_on` should identify the hardware configuration on which the particular firmware was actually tested, including attributable user test reports; otherwise use `unknown`. A report of an installed BIOS or EC version alone is not evidence that the archived package was flashed successfully.
+  - `release_date` records the firmware release date only. Keep BIOS build dates, dates displayed by a device, customer-support request or delivery dates, and submission dates separately in `notes` or the README. Preserve ambiguous date formats verbatim instead of guessing.
 - Keep the Chinese and English model documentation aligned when both are present. Preserve the repository's existing language and formatting conventions.
 
 ## 6. Homepage and navigation
@@ -94,13 +99,15 @@ Do not add empty checklist sections or ask submitters to provide information tha
 - The root README model index is intentionally concise: organize models by product series and link to the corresponding second-level model directories.
 - Do not restore large CPU/motherboard/BIOS tables to the homepage unless the repository owner explicitly asks for them.
 - When adding a model or changing a model's directory, update the relevant Chinese and English homepage links and ensure they point to existing paths.
-- Keep the six current series groupings consistent unless new reliable model information or an explicit maintainer decision requires a change.
+- Follow the current series groupings in the root README files. Do not hard-code the number of series, models, or firmware files; the archive grows as new firmware is contributed.
 - Do not change unrelated homepage sections when a task only asks for a model-index or submission-guidance edit.
 
 ## 7. Evidence, wording, and privacy
 
 - Keep claims factual, concise, and traceable to the source available in the repository or the PR.
 - Clearly distinguish official manufacturer information, customer-service-provided information, user-submitted information, and AI inference. Do not present an inference as an official statement.
+- Attribute community contributions to their public GitHub usernames, when available and relevant, and preserve links to the original discussion, comment, or other source. Do not invent attribution or expose private account information.
+- A matching BIOS version or filename prefix does not prove motherboard identity or package compatibility. Distinguish device-reported identifiers, firmware filename prefixes, and independently confirmed platform IDs.
 - If a model name, product series, motherboard identifier, chassis relationship, or BIOS platform is uncertain, preserve the uncertainty and ask for clarification when it materially affects where firmware should be filed.
 - Do not invent a product's official marketing name. Use the model name shown by MECHREVO or clearly label a community-reported alias.
 - Do not copy personal serial numbers, account details, contact information, or other unnecessary personal data into public files, commits, PR descriptions, or issue references. If a user report contains such data, omit it from the archive.
@@ -126,5 +133,11 @@ Perform the checks that are applicable to the change:
 5. Confirm Chinese and English pages remain aligned when both are affected.
 6. Review the final diff for unrelated edits, accidental binary changes, personal information, and unsupported claims.
 7. Report exactly which checks were run and any checks that could not be performed.
+
+### Automated validation
+
+- The `Validate repository` workflow (`.github/workflows/validate-manifests.yml`) runs on pushes affecting model manifests or model READMEs, the validation tools, or the workflow itself. Pull requests affecting `models/**`, the validation tools, or the workflow are checked, including binary-only PRs. Manual runs are available through GitHub Actions.
+- A binary-only push does not by itself trigger automatic validation. This is not an exemption from the archive rules: every contributed binary must be in the correct `firmware/` directory and referenced by its manifest, with the actual filename and byte size.
+- Before submitting a PR that changes firmware or metadata, run `python tools/validate/validate_manifest.py` locally when possible (requires PyYAML), and keep the related documentation and metadata consistent. Do not disable or weaken validation to make a contribution pass.
 
 When a check cannot be performed, state that limitation instead of implying the repository is fully validated.
