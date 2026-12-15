@@ -24,3 +24,4 @@
 ## 海外参考
 
 - **海外同平台机型：** TUXEDO Stellaris Slim 15 Gen6（AMD），主板标识同为 `GMxHGxx`：[TUXEDO 官方产品页](https://www.tuxedocomputers.com/en/TUXEDO-Stellaris-Slim-15-Gen6-AMD.tuxedo) / [TUXEDO 官方 Windows 驱动下载入口](https://mytuxedo.de/index.php/s/ZeB8FTf8CrpEtJr)（进入后选择对应机型）。
+- **翼龙 15 Pro（2024）海外参考机型：** XMG CORE 15 (M24 / `XCO15M24`)，官方服务手册文件名标识 `GM5HGxA`，符合 `GMxHGxx` 平台通配范围；XMG 于 2026-05-11 公布 BIOS `N.1.09A10` / EC `1.16.00`：[XMG 官方驱动及固件下载](https://download.schenker-tech.de/package/xmg-core-15-m24-xco15m24/)。仅供平台及版本参考，不代表跨品牌固件可直接刷写。

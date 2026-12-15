@@ -24,3 +24,4 @@
 ## Overseas references
 
 - **Overseas model sharing the platform:** TUXEDO Stellaris Slim 15 Gen6 (AMD), motherboard identifier `GMxHGxx`: [official TUXEDO product page](https://www.tuxedocomputers.com/en/TUXEDO-Stellaris-Slim-15-Gen6-AMD.tuxedo) / [official TUXEDO Windows driver portal](https://mytuxedo.de/index.php/s/ZeB8FTf8CrpEtJr) (select the corresponding model).
+- **Overseas reference model for Yilong 15 Pro (2024):** XMG CORE 15 (M24 / `XCO15M24`); the official service manual filename identifies `GM5HGxA`, which matches the `GMxHGxx` platform wildcard pattern. XMG announced BIOS `N.1.09A10` / EC `1.16.00` on 2026-05-11: [official XMG driver and firmware downloads](https://download.schenker-tech.de/package/xmg-core-15-m24-xco15m24/). For platform and version reference only; cross-brand flashing compatibility is not established.
