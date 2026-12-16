@@ -1,0 +1,30 @@
+schema_version: 1
+
+manufacturer: MECHREVO
+model: 旷世 16 Super
+model_aliases:
+  - 旷世16 Super
+  - 旷世16Super
+platform: unknown
+chassis: unknown
+variants:
+  - name: "豪华版 (Intel Core i9 + RTX 4080)"
+    platform: unknown
+
+firmware:
+  - type: BIOS
+    variant: "豪华版 (Intel Core i9 + RTX 4080)"
+    version: N.1.24MRO22
+    release_date: unknown
+    original_filename: GMxPX9xN124MRO22_CAP.EXE
+    binary_path: firmware/GMxPX9xN124MRO22_CAP.EXE
+    file_size: 9204224
+    source_type: official
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/RPL_12L/GMxPX9xN124MRO22_CAP.EXE"
+    status:
+      - official
+      - unverified
+    tested_on: unknown
+    paired_ec: unknown
+    paired_bios: null
+    notes: "In https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20437691, @xMarioHux reported obtaining the link from MECHREVO customer support on 2026-12-16 for the Kuangshi 16 Super Deluxe Edition (i9 + RTX 4080). The report lists N1.24MRO22, recorded here as N.1.24MRO22. The release date is unknown. GMxPX9x is the filename prefix. The original EXE was downloaded from MECHREVO and archived unchanged. The internal BIOS version and flash compatibility remain unverified."

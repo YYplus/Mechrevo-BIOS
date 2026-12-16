@@ -58,7 +58,7 @@ Models are organized into seven product series. Select a model to open its direc
 
 ### 05 · Kuangshi Series
 
-[Kuangshi 16 Pro](models/旷世16-Pro/), [Kuangshi X](models/耀世16-Ultra-X6AR5xxx/)
+[Kuangshi 16 Pro](models/旷世16-Pro/), [Kuangshi 16 Super](models/旷世16-Super/), [Kuangshi X](models/耀世16-Ultra-X6AR5xxx/)
 
 ---
 

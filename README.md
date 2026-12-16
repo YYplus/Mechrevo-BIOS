@@ -58,7 +58,7 @@
 
 ### 05 · 旷世系列
 
-[旷世 16 Pro](models/旷世16-Pro/)、[旷世 X](models/耀世16-Ultra-X6AR5xxx/)
+[旷世 16 Pro](models/旷世16-Pro/)、[旷世 16 Super](models/旷世16-Super/)、[旷世 X](models/耀世16-Ultra-X6AR5xxx/)
 
 ---
 
