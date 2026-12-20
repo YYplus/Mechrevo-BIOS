@@ -7,15 +7,19 @@
 | Platform / configuration | Current known BIOS | EC |
 |---|---|---|
 | 2023 / `MRID6-23` (Ryzen 9 7945HX + RTX 4060) | `MRID6_23_V40` | `unknown` |
-| 2023 / `MRID6-23` (Ryzen 7 7745HX + RTX 4050) | `MRID6_23_C_V02` (report only) | `MRID6ECV01` |
+| 2023 / `MRID6-23` (Ryzen 7 7745HX + RTX 4050) | `MRID6_23_C_V02` (no update package) | `MRID6ECV01` |
 | `X6DR5xxK` (2025, known update configuration: Ryzen 9 8945HX + RTX 5070 Ti) | `N.1.49MRO58` | `unknown` |
 | 2025 / `X6FR55xx` (Ryzen 9 9955HX + RTX 5070 Ti, reported configuration) | `N.1.40MRO57` (reported newer version) | `unknown` |
 
-### 2023 C-series BIOS report (no file available)
+### 2023 C-series BIOS (community SPI backup)
 
 Thanks to @mqwer76 for the [BIOS screen readings](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20557465) from a Ryzen 7 7745HX + RTX 4050 Laptop system. The factory BIOS was `MRID6_23_C_V02` with EC `MRID6ECV01`, AGESA `DragonRangePI-FL1 1.0.0.3d` and CPU microcode `0x0A601206`. The BIOS screen showed 2025-03-20. The release date is unknown.
 
+On 2026-12-20, @mqwer76 supplied a 32 MiB SPI chip backup. Its `$BVDT$` record contains `MRID6_23_C_V02` and `VORTEX-DRAGONRANGE`. The backup retains custom BIOS settings and device-specific boot data. The repository records only the version information and does not distribute this image.
+
 > [!WARNING]
+> **Do not flash this chip backup onto another machine.** It is not an official update package.
+>
 > The contributor received `MRID6_23_P_V39` from support but did not flash it. Compatibility with the C series is unconfirmed for both P_V39 and the archived V40. Do not use either as a substitute based on the platform name alone.
 
 ## BIOS
