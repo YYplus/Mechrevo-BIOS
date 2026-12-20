@@ -47,7 +47,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Model, year, firmware prefix, version and MECHREVO-domain download URL reported by @baby170303 in Issue #6 (https://github.com/YYplus/Mechrevo-BIOS/issues/6). Original downloaded binary archived with its original filename; internal metadata and flashing compatibility not independently verified."
+    notes: "Model, year, firmware prefix, version and MECHREVO-domain download URL reported by @baby170303 in Issue #6 (https://github.com/YYplus/Mechrevo-BIOS/issues/6). Original downloaded binary archived with its original filename; internal metadata and flashing compatibility not independently verified. @baby170303 (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-19914257) also reported this link for the Core i7-12800HX + RTX 4070 极速版 configuration."
 
   - type: BIOS
     variant: GMxIR7x

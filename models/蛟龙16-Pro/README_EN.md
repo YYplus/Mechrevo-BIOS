@@ -34,9 +34,9 @@ Thanks to @mqwer76 for the [BIOS screen readings](https://github.com/YYplus/Mech
 - `MRID6_23_V40`: first restart after updating may be slow (user report).
 - `N.1.49MRO58`: Control Center update reported by @Blackstone234 ([Issue #1](https://github.com/YYplus/Mechrevo-BIOS/issues/1#issuecomment-6741848173)).
 
-- `N.1.40MRO57`: [Discussion #2](https://github.com/YYplus/Mechrevo-BIOS/discussions/2) reports this newer BIOS lead for the 2025 Jiaolong 16 Pro (Ryzen 9 9955HX + RTX 5070 Ti, `X6FR55xx`). Whether this is the latest release and actual compatibility remain unverified.
+- `N.1.40MRO57`: [@Jyanheron](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20175145) reports this newer BIOS lead for the 2025 Jiaolong 16 Pro (Ryzen 9 9955HX + RTX 5070 Ti, `X6FR55xx`). Whether this is the latest release and actual compatibility remain unverified.
 
-- `N.1.16MRO14`: reported by the contributor as a previously saved factory BIOS for the 2025 Jiaolong 16 Pro (Ryzen 9 8945HX + RTX 5070 Ti, `X6DR5xxK`). The original official download URL is no longer available to the contributor. Version is indicated by the ZIP filename; release date, package contents, EC pairing and actual flashing compatibility have not been independently verified. The submitted ZIP is archived under its original filename, with the community attachment URL retained.
+- `N.1.16MRO14`: reported by [@Blackstone234](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20263154) as a previously saved factory BIOS for the 2025 Jiaolong 16 Pro (Ryzen 9 8945HX + RTX 5070 Ti, `X6DR5xxK`). The original official download URL is no longer available to the contributor. Version is indicated by the ZIP filename; release date, package contents, EC pairing and actual flashing compatibility have not been independently verified. The submitted ZIP is archived under its original filename, with the community attachment URL retained.
 
 ## Overseas references
 

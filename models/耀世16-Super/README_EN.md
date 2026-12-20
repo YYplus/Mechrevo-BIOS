@@ -26,7 +26,7 @@
 - @Icather [test report](https://github.com/YYplus/Mechrevo-BIOS/issues/3#issuecomment-7189742406): the `GM6IX8B` motherboard has System ROM ID `GMxIX9xN`; `N.1.11MRO10` has not been tested on that unit. The maintainer identifies `N.1.10MRO09` as the original installed BIOS version, with no standalone package or download URL available for archiving.
 - Destroyer variant (i9-14900HX + RTX 4080): a customer-support update reportedly resolved blue-screen restarts in performance mode; reported version differs from the filename.
 
-- Supplementary information (provided by the maintainer on 2026-12-15): `N.1.11MRO10` reportedly applies to the 2024 RTX 4080 / 4090 Laptop GPU variants and includes CPU microcode `0x136`. Firmware contents and flash compatibility on both configurations have not been independently verified.
+- On 2026-12-15, [@xmsjx](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20422165) reported CPU microcode `0x136` after updating to `N.1.11MRO10` and said the same BIOS works on both the IX8 (RTX 4080) and IX9 (RTX 4090) variants. The archive has not independently verified the microcode or compatibility.
 
 ## Overseas references
 

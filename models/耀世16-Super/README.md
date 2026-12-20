@@ -26,7 +26,7 @@
 - @Icather [实测反馈](https://github.com/YYplus/Mechrevo-BIOS/issues/3#issuecomment-7189742406)：主板 `GM6IX8B` 的 System ROM ID 为 `GMxIX9xN`，该设备尚未实测 `N.1.11MRO10`。维护者确认 `N.1.10MRO09` 为原机 BIOS 版本，无可供归档的独立文件或下载链接。
 - 毁灭者（i9-14900HX + RTX 4080）：用户反馈客服固件解决狂暴模式蓝屏重启，原帖版本与文件名不一致。
 
-- 2026-12-15 补充信息（维护者提供）：`N.1.11MRO10` 据报适用于 2024 款 RTX 4080 / 4090 Laptop GPU 版本，包含 CPU 微码 `0x136`。尚未独立解析固件或验证两种配置的刷写兼容性。
+- 2026-12-15，[@xmsjx](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20422165) 反馈更新至 `N.1.11MRO10` 后实测 CPU 微码为 `0x136`，并称 IX8（RTX 4080）和 IX9（RTX 4090）可使用同一版 BIOS。仓库尚未独立验证微码和两种配置的兼容性。
 
 ## 海外参考
 

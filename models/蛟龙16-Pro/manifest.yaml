@@ -105,7 +105,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Contributor reports this is a previously saved factory BIOS for the 2025 Jiaolong 16 Pro with Ryzen 9 8945HX + GeForce RTX 5070 Ti (X6DR5xxK). Original official download URL unknown; source_url is the supplied community attachment, not an official vendor URL. Version indicated by ZIP filename. Original submitted ZIP archived without modification. Package contents, internal version, release date, EC pairing and actual flashing compatibility not independently verified."
+    notes: "@Blackstone234 (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20263154) reports this is a previously saved factory BIOS for the 2025 Jiaolong 16 Pro with Ryzen 9 8945HX + GeForce RTX 5070 Ti (X6DR5xxK). Original official download URL unknown; source_url is the supplied community attachment, not an official vendor URL. Version indicated by ZIP filename. Original submitted ZIP archived without modification. Package contents, internal version, release date, EC pairing and actual flashing compatibility not independently verified."
 
   - type: BIOS
     variant: "2025 / X6FR55xx"
@@ -139,4 +139,4 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Reported in https://github.com/YYplus/Mechrevo-BIOS/discussions/2 for the 2025 Jiaolong 16 Pro with Ryzen 9 9955HX + RTX 5070 Ti and platform X6FR55xx. Version from official URL filename. Original named EXE uploaded by the maintainer and archived; equivalence to the vendor download, internal metadata, latest-release status and actual flashing compatibility remain unverified."
+    notes: "Reported by @Jyanheron (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20175145) for the 2025 Jiaolong 16 Pro with Ryzen 9 9955HX + RTX 5070 Ti and platform X6FR55xx. Version from official URL filename. Original named EXE uploaded by the maintainer and archived; equivalence to the vendor download, internal metadata, latest-release status and actual flashing compatibility remain unverified."
