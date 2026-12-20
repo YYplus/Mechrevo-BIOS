@@ -36,6 +36,27 @@ firmware:
     notes: "MECHREVO support-provided BIOS for 2023 Jiaolong 16 Pro, Ryzen 9 7945HX + RTX 4060; first reboot after update reported to take longer than usual, subsequent reboots normal. Original named EXE uploaded by the maintainer and archived without modification; equivalence to the vendor download and internal firmware metadata have not been independently verified."
 
   - type: BIOS
+    variant: "2023 / MRID6-23"
+    platform: MRID6-23
+    version: MRID6_23_C_V02
+    release_date: unknown
+    original_filename: unknown
+    binary_path: unknown
+    file_size: unknown
+    source_type: user-provided
+    source_url: "https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20557465"
+    status:
+      - unverified
+    tested_on: unknown
+    paired_ec: MRID6ECV01
+    paired_bios: null
+    notes: >-
+      @mqwer76 reported factory BIOS readings on a 2023 Jiaolong 16 Pro with Ryzen 7 7745HX and RTX 4050 Laptop.
+      The displayed BIOS date was 2025-03-20. The same device showed EC MRID6ECV01, AGESA DragonRangePI-FL1 1.0.0.3d
+      and CPU microcode 0x0A601206. No file or official download URL was provided.
+      The contributor did not flash the support-provided MRID6_23_P_V39. Compatibility with P_V39 and V40 is unknown.
+
+  - type: BIOS
     variant: X6DR5xxK
     platform: X6DR5xxK
     version: N.1.49MRO58
