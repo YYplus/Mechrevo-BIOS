@@ -23,4 +23,4 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Model, year, firmware prefix, version and MECHREVO-domain download URL reported by @baby170303 in Issue #7 (https://github.com/YYplus/Mechrevo-BIOS/issues/7). Original downloaded binary archived with its original filename; internal metadata and flashing compatibility not independently verified. Missing initial h restored in submitted URL; version N114MRO19 formatted as N.1.14MRO19. @baby170303 (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-19914257) also reported this link for the Core i7 + RTX 4060 极速版 configuration."
+    notes: "@baby170303 shared the 2023 Jiguang Pro download in Issue #7 (https://github.com/YYplus/Mechrevo-BIOS/issues/7). The archive restores the missing initial h in the URL and formats N114MRO19 as N.1.14MRO19. In https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-19914257, @baby170303 identified the Core i7 + RTX 4060 极速版 configuration."

@@ -2,24 +2,21 @@
 
 [简体中文](README.md) | [English](README_EN.md)
 
-As MECHREVO has not provided a unified, comprehensive **public BIOS / EC firmware download index**, this community-maintained repository collects, organizes, and archives official firmware, download links, and version information for MECHREVO models to make firmware easier to find and obtain.
-
-> [!WARNING]
-> **Flashing BIOS / EC firmware carries a risk of making the device unbootable.**
->
-> Confirm the model, firmware version, and target platform before updating, and keep the device on stable AC power throughout the process.
+This independent community archive organizes MECHREVO BIOS and EC files, download links and version history by model and motherboard ID.
 
 > [!NOTE]
 > **A practical way to look for newer BIOS releases**
 >
 > The directory structure and filename pattern used by MECHREVO's official BIOS downloads are now relatively predictable. When looking for a newer BIOS, you can first find the corresponding or same-chassis model from **XMG**, use its newer BIOS version as a version-number reference, and then try replacing the version number in an existing MECHREVO official download URL to check whether a corresponding newer file already exists on MECHREVO's server.
 
-## BIOS update precautions
+## Before updating the BIOS
 
-The following precautions and update steps are based on instructions provided by MECHREVO customer support.
+Review the [pre-update checklist](DISCLAIMER_EN.md). Match the firmware to your motherboard ID and hardware variant, back up your data and connect the power adapter. A power interruption during flashing can leave the computer unable to start.
 
-1. A BIOS update may trigger BitLocker recovery-key verification. Before updating, make sure you know the Microsoft account used to sign in to Windows. You may also disable Device Encryption beforehand. In Windows 11, go to **Start → Settings → Privacy & security → Device encryption**, or search for “Device encryption” from Windows Search.
-2. Before running the BIOS updater, exit third-party PC management, security, or protection software to avoid conflicts or blocking.
+MECHREVO customer support recommends the following steps.
+
+1. A BIOS update can trigger BitLocker recovery. Save the recovery key and make sure you can sign in to the Microsoft account linked to Windows. In Windows 11, you can also turn off **Device encryption** under **Start → Settings → Privacy & security → Device encryption**.
+2. Close third-party system management and security utilities before starting the BIOS updater.
 
 ## BIOS update steps
 
@@ -95,14 +92,6 @@ Do not modify firmware binaries before committing them.
 ## Submitting BIOS / EC information
 
 You are welcome to share firmware leads in [Discussions](https://github.com/YYplus/Mechrevo-BIOS/discussions). **All we need is the MECHREVO model name and either a BIOS / EC firmware download link or the firmware file itself.** Other details are optional.
-
-## Disclaimer
-
-This is an independent community project and is not affiliated with MECHREVO or its related companies, and it does not represent official MECHREVO technical support.
-
-Flashing BIOS / EC firmware is a high-risk operation. Before using firmware from this repository, verify the model, hardware variant, platform, and firmware version, and retain important data and the BitLocker recovery key. Users assume the risks associated with flashing, upgrading, or downgrading firmware.
-
-See [DISCLAIMER.md](DISCLAIMER.md) for the full disclaimer.
 
 ## License
 

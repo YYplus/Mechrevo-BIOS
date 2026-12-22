@@ -19,7 +19,7 @@
 
 ## Ryzen 7 7735H — community-reported firmware
 
-A [community collection](https://www.bilibili.com/opus/833970146520334360) (edited 2025-01-25) associates the Ryzen 7 7735H Jiaolong 16K with the `GMxBGxx` family and reports related Jiaolong 15K / 17K configurations. The maintainer has uploaded the original named files for archiving, with their MECHREVO-domain URLs retained; equivalence to the vendor downloads, package contents and exact compatibility have not been independently verified. The same report warns that the 7435H variant is incompatible; do not use these leads as evidence of compatibility with other CPU variants.
+The [community collection](https://www.bilibili.com/opus/833970146520334360) (edited 2025-01-25) identifies the Ryzen 7 7735H Jiaolong 16K as part of the `GMxBGxx` family and lists related Jiaolong 15K and 17K configurations. The source excludes the 7435H variant from the releases below.
 
 | BIOS version | Original filename | Official source |
 |---|---|---|
@@ -30,4 +30,4 @@ A [community collection](https://www.bilibili.com/opus/833970146520334360) (edit
 | `N.1.12MRO11` | [`BIOS_N1.12MRO11.zip`](firmware/BIOS_N1.12MRO11.zip) | [MECHREVO (reported link)](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/BIOS_N1.12MRO11.zip) |
 | `N.1.11MRO09` | [`BIOS_N1.11MRO09.zip`](firmware/BIOS_N1.11MRO09.zip) | [MECHREVO (reported link)](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/BIOS_N1.11MRO09.zip) |
 
-The two filenames containing EC labels indicate EC 1.33 and 1.29 respectively; the actual EC contents and pairing are unverified. The existing `BIOS_N1.26MRO24.zip` and the EC-labelled ZIP are retained as separate archived files; their contents and relationship have not been confirmed. The edit date of the community post is not a firmware release date.
+The archive contains two separate ZIP files for `N.1.26MRO24`. The filename `BIOS_N1.26MRO24_EC_1.33.zip` indicates EC `1.33`, and `BIOS_N1.21MRO18_EC_1.29.zip` indicates EC `1.29`.

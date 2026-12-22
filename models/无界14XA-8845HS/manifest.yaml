@@ -24,7 +24,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Official URL provided by MECHREVO customer service, also reported publicly. GXxHXxx is the filename prefix, not a confirmed motherboard identifier. Original EXE archived in firmware/; size 9,843,216 bytes. Do not conflate with the Intel 155H Wujie 14X."
+    notes: "MECHREVO support provided the download for the AMD Ryzen 7 8845HS variant. The filename prefix is GXxHXxx."
 
   - type: BIOS
     version: N.1.15MRO27
@@ -40,4 +40,4 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Reported by @baby170303 in Issue #8 (https://github.com/YYplus/Mechrevo-BIOS/issues/8) for Wujie 14X (2024, Ryzen 7 8845HS), filename prefix GXxHXxx. Original downloaded binary archived in firmware/ with its original filename; internal metadata and precise compatibility with N.1.14MRO50 variants are unverified."
+    notes: "@baby170303 shared this release for the 2024 Wujie 14X with Ryzen 7 8845HS in Issue #8 (https://github.com/YYplus/Mechrevo-BIOS/issues/8). The filename prefix is GXxHXxx."

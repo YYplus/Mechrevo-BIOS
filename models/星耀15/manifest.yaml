@@ -26,4 +26,4 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Reported by @jiguo1999 (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20158418) for Xingyao 15 AI 9 H 365. Contributor states the official-domain BIOS URL was obtained from MECHREVO customer support on 2026-12-05, not a release date. Filename token STX111 is not a confirmed internal BIOS version or platform ID. Original named EXE uploaded by the maintainer and archived; equivalence to the vendor download, internal metadata and compatibility unverified."
+    notes: "@jiguo1999 (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20158418) obtained the link from MECHREVO support on 2026-12-05 for the AI 9 H 365 variant of Xingyao 15."

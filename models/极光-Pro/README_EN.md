@@ -20,4 +20,4 @@
 
 Contributor: @baby170303 ([Issue #7](https://github.com/YYplus/Mechrevo-BIOS/issues/7)).
 
-[@baby170303](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-19914257) reported `N.1.14MRO19` for the Core i7 + RTX 4060 极速版 configuration. Flash compatibility remains unverified.
+[@baby170303](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-19914257) shared the `N.1.14MRO19` download link for the Core i7 + RTX 4060 极速版 configuration.

@@ -16,4 +16,4 @@ For new firmware, provide as much of the following as possible:
 
 Official firmware binaries may be committed directly under the matching model/platform `firmware/` directory. Preserve the original vendor filename.
 
-Use `unknown` for information that has not been confirmed.
+Use `unknown` for missing values in `manifest.yaml`.

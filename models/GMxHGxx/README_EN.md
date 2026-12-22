@@ -8,30 +8,29 @@
 |---|---|
 | Applicable models | Yilong 15 Pro (2024), Jiaolong 16S |
 | BIOS platform | `GMxHGxx` |
-| EC | `1.15` (N.1.09MRO19 ZIP filename); otherwise `unknown` |
+| EC | `1.15` (from the `N.1.09MRO19` ZIP filename) |
 
 ## BIOS
 
-| Version | File | Official source |
+| Version | File | Source |
 |---|---|---|
 | `N.1.10MRO28` | [`GMxHGxxN110MRO28_CAP.EXE`](firmware/GMxHGxxN110MRO28_CAP.EXE) / [`GMxHGxxN110MRO28_CAP.zip`](firmware/GMxHGxxN110MRO28_CAP.zip) (community ZIP) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxHGxxN110MRO28_CAP.EXE) / [community ZIP](https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip) |
-| `N.1.09MRO19` | [`GMxHGxxN109MRO19_CAP.EXE`](firmware/GMxHGxxN109MRO19_CAP.EXE) | no official URL found |
+| `N.1.09MRO19` | [`GMxHGxxN109MRO19_CAP.EXE`](firmware/GMxHGxxN109MRO19_CAP.EXE) | Community contribution |
 | `N.1.09MRO19` | [`BIOS_N.1.09MRO19_EC_1.15.zip`](firmware/BIOS_N.1.09MRO19_EC_1.15.zip) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N.1.09MRO19_EC_1.15.zip) / [community ZIP](https://github.com/user-attachments/files/35846979/BIOS_N.1.09MRO19_EC_1.15.zip) |
 | `N.1.08MRO50` | [`GMxHGxxN108MRO50_CAP.EXE`](firmware/GMxHGxxN108MRO50_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN108MRO50_CAP.EXE) |
 | `N.1.08MRO50` | [`GMxHGxxN108MRO50_CAP.zip`](firmware/GMxHGxxN108MRO50_CAP.zip) (community ZIP) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN108MRO50_CAP.EXE) / [community ZIP](https://github.com/user-attachments/files/35846947/GMxHGxxN108MRO50_CAP.zip) |
-| `N.1.08MRO16` | [`GMxHGxxN108MRO16_CAP.EXE`](firmware/GMxHGxxN108MRO16_CAP.EXE) | no official URL found |
-| `N.1.08MRO15` | [`GMxHGxxN108MRO15_CAP.EXE`](firmware/GMxHGxxN108MRO15_CAP.EXE) | no official URL found |
-| `N.1.08MRO14` | [`GMxHGxxN108MRO14_CAP.EXE`](firmware/GMxHGxxN108MRO14_CAP.EXE) | no official URL found |
+| `N.1.08MRO16` | [`GMxHGxxN108MRO16_CAP.EXE`](firmware/GMxHGxxN108MRO16_CAP.EXE) | Community contribution |
+| `N.1.08MRO15` | [`GMxHGxxN108MRO15_CAP.EXE`](firmware/GMxHGxxN108MRO15_CAP.EXE) | Community contribution |
+| `N.1.08MRO14` | [`GMxHGxxN108MRO14_CAP.EXE`](firmware/GMxHGxxN108MRO14_CAP.EXE) | Community contribution |
 | `N.1.07MRO12` | [`GMxHGxxN107MRO12_CAP.exe`](firmware/GMxHGxxN107MRO12_CAP.exe) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN107MRO12_CAP.EXE) |
 | `N.1.07MRO12` | [`GMxHGxxN107MRO12_CAP.zip`](firmware/GMxHGxxN107MRO12_CAP.zip) (community ZIP) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN107MRO12_CAP.EXE) / [community ZIP](https://github.com/user-attachments/files/35846994/GMxHGxxN107MRO12_CAP.zip) |
-| `N.1.06MRO11` | [`GMxHGxxN106MRO11_CAP.exe`](firmware/GMxHGxxN106MRO11_CAP.exe) | no official URL found |
+| `N.1.06MRO11` | [`GMxHGxxN106MRO11_CAP.exe`](firmware/GMxHGxxN106MRO11_CAP.exe) | Community contribution |
 
-- [@ajszsj](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173) shared three earlier releases and four ZIP attachments for the 2024 Yilong 15 Pro. Compatibility of those releases with Jiaolong 16S has not been independently confirmed. EC 1.15 is stated in the N.1.09MRO19 package filename; its contents and pairing have not been independently verified. Uploaded community ZIPs are preserved as supplied; their contents have not been compared with the official packages. The N.1.10MRO28 official EXE remains the canonical archive; the separately supplied ZIP is retained without assuming identical contents.
-- The `N.1.06MRO11`, `N.1.08MRO14`, `N.1.08MRO15`, `N.1.08MRO16` and `N.1.09MRO19` EXEs were collected by the community; no valid official download URL was found, and their contents and EC pairing have not been checked.
-- @xmsjx [PR #13](https://github.com/YYplus/Mechrevo-BIOS/pull/13) supplied seven original MECHREVO MRO EXEs. The contributor's Compatibility section reports successful flashing of all seven on a 2024 Yilong 15 Pro (AMD 8745H + RTX 4060 Laptop GPU); the Validation section still says no flash testing. This is an attributed report, not independent verification; compatibility with other configurations and equivalence to the existing ZIPs remain unverified.
+- [@ajszsj](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173) contributed three earlier releases and four ZIPs for the 2024 Yilong 15 Pro. The archive includes both the official MECHREVO EXE and the community ZIP for `N.1.10MRO28`.
+- In [PR #13](https://github.com/YYplus/Mechrevo-BIOS/pull/13), @xmsjx contributed seven original MECHREVO MRO executables and reported successfully flashing all seven on a 2024 Yilong 15 Pro with an AMD 8745H and RTX 4060 Laptop GPU.
 
 ## Overseas references
 
 - **Overseas model sharing the platform:** TUXEDO Stellaris Slim 15 Gen6 (AMD), motherboard identifier `GMxHGxx`: [official TUXEDO product page](https://www.tuxedocomputers.com/en/TUXEDO-Stellaris-Slim-15-Gen6-AMD.tuxedo) / [official TUXEDO Windows driver portal](https://mytuxedo.de/index.php/s/ZeB8FTf8CrpEtJr) (select the corresponding model).
-- **Overseas reference model for Yilong 15 Pro (2024):** XMG CORE 15 (M24 / `XCO15M24`); the official service manual filename identifies `GM5HGxA`, which matches the `GMxHGxx` platform wildcard pattern. XMG announced BIOS `N.1.09A10` / EC `1.16.00` on 2026-05-11: [official XMG driver and firmware downloads](https://download.schenker-tech.de/package/xmg-core-15-m24-xco15m24/). For platform and version reference only; cross-brand flashing compatibility is not established. Link shared by [@xmsjx](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20421606).
-- **Overseas reference reported by @xmsjx:** Slimbook Creative (Ryzen 8845HS), [Slimbook driver directory](https://cloud.slimbook.com/s/download?dir=/Laptops/Creative/Ryzen-8845HS/). The contributor also [reported cross-brand flashing results](https://github.com/YYplus/Mechrevo-BIOS/pull/13#issuecomment-7736146500) for XMG and Slimbook on one 2024 Yilong 15 Pro (AMD 8745H + RTX 4060 Laptop GPU). This is not a recommendation to flash overseas firmware; the archive does not store other-brand firmware binaries.
+- **XMG CORE 15** (M24 / `XCO15M24`) uses the identifier `GM5HGxA` in its service manual filename, matching `GMxHGxx`. XMG announced BIOS `N.1.09A10` and EC `1.16.00` on 2026-05-11. Thanks to [@xmsjx](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20421606) for the link to [official XMG driver and firmware downloads](https://download.schenker-tech.de/package/xmg-core-15-m24-xco15m24/).
+- **Slimbook Creative** (Ryzen 8845HS). @xmsjx shared the [Slimbook driver directory](https://cloud.slimbook.com/s/download?dir=/Laptops/Creative/Ryzen-8845HS/) and [flash results for XMG and Slimbook firmware](https://github.com/YYplus/Mechrevo-BIOS/pull/13#issuecomment-7736146500) on a 2024 Yilong 15 Pro with an AMD 8745H and RTX 4060 Laptop GPU.

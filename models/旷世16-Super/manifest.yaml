@@ -27,4 +27,4 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "In https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20437691, @xMarioHux reported obtaining the link from MECHREVO customer support on 2026-12-16 for the Kuangshi 16 Super Deluxe Edition (i9 + RTX 4080). The report lists N1.24MRO22, recorded here as N.1.24MRO22. The release date is unknown. GMxPX9x is the filename prefix. The original EXE was downloaded from MECHREVO and archived unchanged. The internal BIOS version and flash compatibility remain unverified."
+    notes: "@xMarioHux shared the link in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20437691 after obtaining it from MECHREVO support on 2026-12-16 for the Kuangshi 16 Super Deluxe Edition (i9 + RTX 4080). The submission lists N1.24MRO22. The filename prefix is GMxPX9x."

@@ -10,7 +10,7 @@
 | Known configuration | Intel Core i9-14900HX + GeForce RTX 4080 Laptop GPU (12 GB) |
 | Motherboard model | `GM6IX8B` |
 | BIOS platform / firmware prefix | `GMxIX9x` (reported System ROM ID: `GMxIX9xN`) |
-| Original installed BIOS version | `N.1.10MRO09` (version information only; no standalone package available) |
+| Original BIOS version | `N.1.10MRO09` |
 | Archived BIOS version | `N.1.11MRO10` (filename) |
 | `N.1.10MRO09` BIOS date | 2025-01-07 (user report) |
 | EC | `unknown` |
@@ -23,10 +23,9 @@
 
 ## User reports
 
-- @Icather [test report](https://github.com/YYplus/Mechrevo-BIOS/issues/3#issuecomment-7189742406): the `GM6IX8B` motherboard has System ROM ID `GMxIX9xN`; `N.1.11MRO10` has not been tested on that unit. The maintainer identifies `N.1.10MRO09` as the original installed BIOS version, with no standalone package or download URL available for archiving.
-- Destroyer variant (i9-14900HX + RTX 4080): a customer-support update reportedly resolved blue-screen restarts in performance mode; reported version differs from the filename.
-
-- On 2026-12-15, [@xmsjx](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20422165) reported CPU microcode `0x136` after updating to `N.1.11MRO10` and said the same BIOS works on both the IX8 (RTX 4080) and IX9 (RTX 4090) variants. The archive has not independently verified the microcode or compatibility.
+- [Measurements from @Icather](https://github.com/YYplus/Mechrevo-BIOS/issues/3#issuecomment-7189742406) show System ROM ID `GMxIX9xN` on the `GM6IX8B` motherboard.
+- A Destroyer owner (i9-14900HX + RTX 4080) reported that the update from customer support fixed blue-screen restarts in performance mode. The post lists `N.1.10MRO10` and the download filename indicates `N.1.11MRO10`.
+- On 2026-12-15, [@xmsjx](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20422165) reported CPU microcode `0x136` after updating to `N.1.11MRO10` and said the IX8 (RTX 4080) and IX9 (RTX 4090) variants share this BIOS.
 
 ## Overseas references
 

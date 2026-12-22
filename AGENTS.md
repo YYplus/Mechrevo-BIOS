@@ -57,7 +57,7 @@ Use a short, factual description. Include the following when relevant:
 - **Model / series:** the MECHREVO model name and hardware variant, if known.
 - **Change:** firmware added, metadata changed, links corrected, or documentation updated.
 - **Source:** official MECHREVO URL, customer-service-provided link, user-submitted file, or other specific source.
-- **Compatibility:** state only what the available evidence supports; distinguish a confirmed model match from a reported or possible cross-model match.
+- **Compatibility:** list the applicable models by motherboard ID under `docs/firmware-policy.md`. Attribute flash reports to the specific hardware and firmware version tested.
 - **Validation:** list checks actually performed. If none were run, say so.
 
 Do not add empty checklist sections or ask submitters to provide information that is not available.
@@ -69,11 +69,11 @@ Do not add empty checklist sections or ask submitters to provide information tha
 - Preserve the actual downloaded or supplied original filename exactly, including extension case. A download URL's filename may differ in capitalization from the downloaded file; keep the URL unchanged and do not rename the file to match it. Do not rename, repack, patch, edit, strip, or otherwise modify BIOS / EC binaries.
 - When the original firmware file is supplied and can be added to the repository, include the binary itself rather than recording only a download URL. If the file is unavailable or cannot be committed, record the source URL and clearly leave the archive path unavailable.
 - Keep the original vendor download URL in `manifest.yaml` and the model README whenever it is known.
-- Historical factory firmware and other community-preserved firmware are welcome even if the original vendor URL is no longer available. Record the actual community source or attachment URL when known, mark the vendor URL as unknown in the notes, and use `user-provided` for community-supplied files. Do not describe them as independently verified official downloads.
+- For historical factory firmware and other community copies, use `user-provided` and record the original source or attachment URL. Put additional links in `notes`. Use `unknown` for missing URLs.
 - Preserve an original vendor or contributor ZIP containing BIOS and EC files as a complete package. Do not extract, repack, or duplicate its contents for archiving. Record the original archive filename, the reported internal filenames when relevant, and the known or reported EC pairing; distinguish reported contents from inspected contents. An EC version alone is not evidence of a separate EC firmware file.
 - Do not invent firmware versions, release dates, CPU variants, motherboard IDs, platform IDs, EC pairings, file sizes, or compatibility claims.
 - Use `unknown` for unavailable scalar metadata, following the existing schema. Do not fill unknown values by guessing from a filename or from a similar-looking model.
-- A user report that a BIOS update succeeded is useful compatibility evidence, but it does not automatically prove universal compatibility across every configuration in the same product family.
+- Group MECHREVO models with the same motherboard ID for BIOS compatibility. Carry that model list forward for new versions on the same board. Record flash reports separately by version and configuration.
 - If the same firmware binary is intentionally shared by multiple model entries, avoid storing duplicate copies. Link to the canonical archived file and explain the relationship in the relevant model documentation and metadata. Do not assume two models share firmware merely because their names or chassis look similar.
 - Do not add firmware unrelated to MECHREVO or unrelated utilities/drivers to a BIOS/EC archive directory.
 
@@ -89,8 +89,8 @@ Do not add empty checklist sections or ask submitters to provide information tha
   - `file_size` must match the actual file size in bytes, or be `unknown` when no binary is archived.
   - `source_type` should reflect the actual source, such as `official`, `user-provided`, or `unknown`.
   - `source_url` should be the original source URL, whether a vendor download or a community attachment, or `unknown`. Preserve other relevant source links in `notes`.
-  - `status` must not imply testing or verification that did not happen.
-  - `tested_on` should identify the hardware configuration on which the particular firmware was actually tested, including attributable user test reports; otherwise use `unknown`. A report of an installed BIOS or EC version alone is not evidence that the archived package was flashed successfully.
+  - `status` records source and verification state. Use `verified` and `tested` only when supported by evidence.
+  - `tested_on` identifies the hardware on which this package was flashed, including attributed user reports. Use `unknown` when only an installed version is available.
   - `release_date` records the firmware release date only. Keep BIOS build dates, dates displayed by a device, customer-support request or delivery dates, and submission dates separately in `notes` or the README. Preserve ambiguous date formats verbatim instead of guessing.
 - Keep the Chinese and English model documentation aligned when both are present. Preserve the repository's existing language and formatting conventions.
 
@@ -107,8 +107,8 @@ Do not add empty checklist sections or ask submitters to provide information tha
 - Keep claims factual, concise, and traceable to the source available in the repository or the PR.
 - Clearly distinguish official manufacturer information, customer-service-provided information, user-submitted information, and AI inference. Do not present an inference as an official statement.
 - Attribute community contributions to their public GitHub usernames, when available and relevant, and preserve links to the original discussion, comment, or other source. Do not invent attribution or expose private account information.
-- A matching BIOS version or filename prefix does not prove motherboard identity or package compatibility. Distinguish device-reported identifiers, firmware filename prefixes, and independently confirmed platform IDs.
-- If a model name, product series, motherboard identifier, chassis relationship, or BIOS platform is uncertain, preserve the uncertainty and ask for clarification when it materially affects where firmware should be filed.
+- Distinguish the motherboard ID reported by the device, the BIOS platform and the filename prefix. Label each identifier by its source.
+- Use README text and `notes` for sources, observations and specific hardware differences. Keep missing values and verification status in the structured fields. Omit generic caveats and repeated lists of checks. Ask for clarification when missing information affects where to file the firmware.
 - Do not invent a product's official marketing name. Use the model name shown by MECHREVO or clearly label a community-reported alias.
 - Do not copy personal serial numbers, account details, contact information, or other unnecessary personal data into public files, commits, PR descriptions, or issue references. If a user report contains such data, omit it from the archive.
 - Do not add unsupported success stories, testimonials, or promotional language.

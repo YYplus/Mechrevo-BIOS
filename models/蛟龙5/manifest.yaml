@@ -21,4 +21,4 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Contributor confirms this official ZIP includes a BIOS for MECHREVO Jiaolong 5. Exact BIOS version/platform not verified; file archived. Original named file uploaded by the maintainer and archived without modification; not independently compared with the vendor download."
+    notes: "The contributor identified the official ZIP as a BIOS package for MECHREVO Jiaolong 5."

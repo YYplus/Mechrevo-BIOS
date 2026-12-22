@@ -41,4 +41,4 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "MECHREVO-domain URL and original named EXE supplied by the maintainer. Version and GMxIX7x prefix are indicated by the filename; archived under Yaoshi 16 Pro based on the existing GMxIX7x firmware family. Original filename case preserved. A Yaoshi 15 Pro (i7-14650HX, GM5IX0A) user reported upgrading from the installed N.1.07MRO13 version to N.1.07MRO15, but this does not verify this N.1.07MRO13 package on either model. Equivalence to the vendor download, internal metadata and actual flashing compatibility unverified."
+    notes: "The maintainer supplied the MECHREVO download link and the original EXE. The filename identifies the GMxIX7x family and N.1.07MRO13. A Yaoshi 15 Pro owner (i7-14650HX, GM5IX0A) reported updating from this installed version to N.1.07MRO15."

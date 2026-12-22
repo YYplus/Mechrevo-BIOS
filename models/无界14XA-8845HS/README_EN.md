@@ -8,7 +8,7 @@
 |---|---|
 | Model | Wujie 14XA / Wujie 14X (AMD 8845HS variant) |
 | Known configuration | AMD Ryzen 7 8845HS |
-| BIOS filename prefix | `GXxHXxx` (actual motherboard identifier not yet confirmed) |
+| BIOS filename prefix | `GXxHXxx` |
 | Known BIOS versions | `N.1.14MRO50` / `N.1.15MRO27` |
 | EC | `unknown` |
 

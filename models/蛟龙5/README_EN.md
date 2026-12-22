@@ -15,4 +15,4 @@
 
 | Version | Official ZIP filename | Official source |
 |---|---|---|
-| Unknown | [`AfuWin64Cap124.zip`](firmware/AfuWin64Cap124.zip) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/AfuWin64Cap124.zip) |
+| `unknown` | [`AfuWin64Cap124.zip`](firmware/AfuWin64Cap124.zip) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/AfuWin64Cap124.zip) |

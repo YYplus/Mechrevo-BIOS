@@ -25,7 +25,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Applicable to MECHREVO 翼龙 15 Pro (2024) and 蛟龙 16S. Alternate community ZIP from @ajszsj (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173): https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip. The separately uploaded ZIP is also archived in firmware/; contents not compared with the archived original EXE."
+    notes: "Yilong 15 Pro (2024) and Jiaolong 16S share this release. The archive also includes the ZIP contributed by @ajszsj (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173) at https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -42,7 +42,7 @@ firmware:
     tested_on: unknown
     paired_ec: "1.15"
     paired_bios: null
-    notes: "Earlier BIOS for Yilong 15 Pro (2024), reported by @ajszsj (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173); archived ZIP supplied by the maintainer. Alternate community ZIP: https://github.com/user-attachments/files/35846979/BIOS_N.1.09MRO19_EC_1.15.zip. Official-domain URL retained; no comparison with the vendor download. ZIP contents, internal metadata and compatibility with Jiaolong 16S unverified. EC 1.15 is indicated by the ZIP filename only; pairing and contents have not been independently confirmed."
+    notes: "@ajszsj shared the download for Yilong 15 Pro (2024) in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The maintainer archived the ZIP. Its filename lists EC 1.15. The community copy is at https://github.com/user-attachments/files/35846979/BIOS_N.1.09MRO19_EC_1.15.zip."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -59,7 +59,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Earlier BIOS for Yilong 15 Pro (2024), reported by @ajszsj (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173). Original submitted ZIP archived unchanged. Official EXE URL: https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN108MRO50_CAP.EXE; a separate community-supplied EXE is now archived from @xmsjx in https://github.com/YYplus/Mechrevo-BIOS/pull/13. ZIP contents, equivalence to the official EXE, internal metadata and compatibility with Jiaolong 16S unverified."
+    notes: "@ajszsj shared this ZIP for Yilong 15 Pro (2024) in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The official EXE is at https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN108MRO50_CAP.EXE. @xmsjx contributed the archived EXE in https://github.com/YYplus/Mechrevo-BIOS/pull/13."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -76,7 +76,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Earlier BIOS for Yilong 15 Pro (2024), reported by @ajszsj (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173). Original submitted ZIP archived unchanged. Official EXE URL: https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN107MRO12_CAP.EXE; a separate community-supplied EXE is now archived from @xmsjx in https://github.com/YYplus/Mechrevo-BIOS/pull/13. ZIP contents, equivalence to the official EXE, internal metadata and compatibility with Jiaolong 16S unverified."
+    notes: "@ajszsj shared this ZIP for Yilong 15 Pro (2024) in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The official EXE is at https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN107MRO12_CAP.EXE. @xmsjx contributed the archived EXE in https://github.com/YYplus/Mechrevo-BIOS/pull/13."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -93,7 +93,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Community ZIP submitted by @ajszsj (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173), archived as uploaded. Official EXE URL: https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxHGxxN110MRO28_CAP.EXE; the existing official EXE is the canonical archive. ZIP contents and equivalence to the EXE have not been checked; retain both supplied formats without assuming duplication."
+    notes: "@ajszsj supplied this community ZIP in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The main archive for this version is the official EXE from https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxHGxxN110MRO28_CAP.EXE."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -110,7 +110,7 @@ firmware:
     tested_on: "Yilong 15 Pro (2024), AMD 8745H + RTX 4060 Laptop GPU (reported by @xmsjx in PR #13; see notes)"
     paired_ec: unknown
     paired_bios: null
-    notes: "Community-collected MECHREVO GMxHGxx package for Yilong 15 Pro (2024); official download URL not found. Contents not inspected; compatibility with Jiaolong 16S unverified. Submitted unchanged by @xmsjx in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The PR Compatibility section reports successful flashing of all submitted MRO versions on a 2024 Yilong 15 Pro with AMD 8745H and RTX 4060; its Validation section still says no flash testing. Treat this as an attributed user report, not independent verification. Exact package contents, EC pairing and compatibility with other configurations remain unverified."
+    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -127,7 +127,7 @@ firmware:
     tested_on: "Yilong 15 Pro (2024), AMD 8745H + RTX 4060 Laptop GPU (reported by @xmsjx in PR #13; see notes)"
     paired_ec: unknown
     paired_bios: null
-    notes: "Community-supplied EXE with a known vendor URL; same vendor URL as the existing community ZIP entry. Archived unchanged. ZIP contents and equivalence to this EXE not compared; EC pairing and compatibility with Jiaolong 16S unverified. Submitted unchanged by @xmsjx in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The PR Compatibility section reports successful flashing of all submitted MRO versions on a 2024 Yilong 15 Pro with AMD 8745H and RTX 4060; its Validation section still says no flash testing. Treat this as an attributed user report, not independent verification. Exact package contents, EC pairing and compatibility with other configurations remain unverified."
+    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The archive also includes a community ZIP for this version."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -144,7 +144,7 @@ firmware:
     tested_on: "Yilong 15 Pro (2024), AMD 8745H + RTX 4060 Laptop GPU (reported by @xmsjx in PR #13; see notes)"
     paired_ec: unknown
     paired_bios: null
-    notes: "Community-collected MECHREVO GMxHGxx package for Yilong 15 Pro (2024); official download URL not found. Contents not inspected. Submitted unchanged by @xmsjx in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The PR Compatibility section reports successful flashing of all submitted MRO versions on a 2024 Yilong 15 Pro with AMD 8745H and RTX 4060; its Validation section still says no flash testing. Treat this as an attributed user report, not independent verification. Exact package contents, EC pairing and compatibility with other configurations remain unverified."
+    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -161,7 +161,7 @@ firmware:
     tested_on: "Yilong 15 Pro (2024), AMD 8745H + RTX 4060 Laptop GPU (reported by @xmsjx in PR #13; see notes)"
     paired_ec: unknown
     paired_bios: null
-    notes: "Community-collected MECHREVO GMxHGxx package for Yilong 15 Pro (2024); official download URL not found. Contents not inspected. Submitted unchanged by @xmsjx in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The PR Compatibility section reports successful flashing of all submitted MRO versions on a 2024 Yilong 15 Pro with AMD 8745H and RTX 4060; its Validation section still says no flash testing. Treat this as an attributed user report, not independent verification. Exact package contents, EC pairing and compatibility with other configurations remain unverified."
+    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -178,7 +178,7 @@ firmware:
     tested_on: "Yilong 15 Pro (2024), AMD 8745H + RTX 4060 Laptop GPU (reported by @xmsjx in PR #13; see notes)"
     paired_ec: unknown
     paired_bios: null
-    notes: "Community-collected MECHREVO GMxHGxx package for Yilong 15 Pro (2024); official download URL not found. Contents not inspected. Submitted unchanged by @xmsjx in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The PR Compatibility section reports successful flashing of all submitted MRO versions on a 2024 Yilong 15 Pro with AMD 8745H and RTX 4060; its Validation section still says no flash testing. Treat this as an attributed user report, not independent verification. Exact package contents, EC pairing and compatibility with other configurations remain unverified."
+    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -195,7 +195,7 @@ firmware:
     tested_on: "Yilong 15 Pro (2024), AMD 8745H + RTX 4060 Laptop GPU (reported by @xmsjx in PR #13; see notes)"
     paired_ec: unknown
     paired_bios: null
-    notes: "Community-supplied EXE with a known vendor URL; same vendor URL as the existing community ZIP entry. Archived unchanged. ZIP contents and equivalence to this EXE not compared; EC pairing and compatibility with Jiaolong 16S unverified. Submitted unchanged by @xmsjx in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The PR Compatibility section reports successful flashing of all submitted MRO versions on a 2024 Yilong 15 Pro with AMD 8745H and RTX 4060; its Validation section still says no flash testing. Treat this as an attributed user report, not independent verification. Exact package contents, EC pairing and compatibility with other configurations remain unverified."
+    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The archive also includes a community ZIP for this version."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -212,4 +212,4 @@ firmware:
     tested_on: "Yilong 15 Pro (2024), AMD 8745H + RTX 4060 Laptop GPU (reported by @xmsjx in PR #13; see notes)"
     paired_ec: unknown
     paired_bios: null
-    notes: "Community-collected MECHREVO GMxHGxx EXE; separate from the archived BIOS_N.1.09MRO19_EC_1.15.zip (EC 1.15 per ZIP filename). Official URL for this EXE not found. Equivalence to that ZIP unverified. Submitted unchanged by @xmsjx in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The PR Compatibility section reports successful flashing of all submitted MRO versions on a 2024 Yilong 15 Pro with AMD 8745H and RTX 4060; its Validation section still says no flash testing. Treat this as an attributed user report, not independent verification. Exact package contents, EC pairing and compatibility with other configurations remain unverified."
+    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The separate BIOS_N.1.09MRO19_EC_1.15.zip lists EC 1.15 in its filename."

@@ -8,7 +8,7 @@
 |---|---|
 | 机型 | 无界 14XA / 无界 14X（AMD 8845HS 版本） |
 | 已知配置 | AMD Ryzen 7 8845HS |
-| BIOS 文件名前缀 | `GXxHXxx`（实际主板型号待核实） |
+| BIOS 文件名前缀 | `GXxHXxx` |
 | 已知 BIOS 版本 | `N.1.14MRO50` / `N.1.15MRO27` |
 | EC | `unknown` |
 

@@ -29,7 +29,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "MECHREVO-domain URL reported for Jiguang X in https://tieba.baidu.com/p/9552813086 and https://learn.microsoft.com/zh-cn/answers/questions/5681124/windows11-tpm-wmi-1801. Version and platform prefix from filename. URL path contains Test; internal metadata and exact hardware compatibility unverified. A separate forum thread (https://bbs.azurekiln.cn/forum.php?mod=viewthread&tid=56) reports the same version for Jiguang X PR and includes a claim of withdrawal; current status of this URL unknown. Original named file uploaded by the maintainer and archived without modification; not independently compared with the vendor download."
+    notes: "The MECHREVO Test directory link appears in https://tieba.baidu.com/p/9552813086 and https://learn.microsoft.com/zh-cn/answers/questions/5681124/windows11-tpm-wmi-1801. The filename gives the version and platform prefix. A reply in https://bbs.azurekiln.cn/forum.php?mod=viewthread&tid=56 reports the withdrawal of a Jiguang X PR package with the same version."
 
   - type: BIOS
     variant: GMxIR7x
@@ -47,7 +47,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Model, year, firmware prefix, version and MECHREVO-domain download URL reported by @baby170303 in Issue #6 (https://github.com/YYplus/Mechrevo-BIOS/issues/6). Original downloaded binary archived with its original filename; internal metadata and flashing compatibility not independently verified. @baby170303 (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-19914257) also reported this link for the Core i7-12800HX + RTX 4070 极速版 configuration."
+    notes: "@baby170303 shared the 2024 Jiguang X download in Issue #6 (https://github.com/YYplus/Mechrevo-BIOS/issues/6) and identified the Core i7-12800HX + RTX 4070 极速版 configuration in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-19914257."
 
   - type: BIOS
     variant: GMxIR7x
@@ -65,7 +65,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Reported by @baby170303 in Issue #11 (https://github.com/YYplus/Mechrevo-BIOS/issues/11) for Jiguang X (2024), platform GMxIR7x. Contributor reports requesting N.1.06MRO14 from customer support on 2026-11-15 and N.2.02MRO23 on 2026-11-26; these are request dates, not release dates. Original binary archived; internal metadata, exact hardware variant and flashing compatibility are unverified."
+    notes: "@baby170303 reported the 2024 GMxIR7x configuration in Issue #11 (https://github.com/YYplus/Mechrevo-BIOS/issues/11). The contributor requested N.1.06MRO14 from MECHREVO support on 2026-11-15 and N.2.02MRO23 on 2026-11-26."
 
   - type: BIOS
     variant: GMxxQxC
@@ -83,7 +83,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Reported by @baby170303 in Issue #10 (https://github.com/YYplus/Mechrevo-BIOS/issues/10) for Jiguang X (2024), platform GMxxQxC. Original binary archived; internal metadata, exact hardware variant and flashing compatibility are unverified."
+    notes: "@baby170303 shared the link for the 2024 Jiguang X on the GMxxQxC platform in Issue #10 (https://github.com/YYplus/Mechrevo-BIOS/issues/10)."
 
   - type: BIOS
     variant: GMxxQxC
@@ -100,4 +100,4 @@ firmware:
     tested_on: unknown
     paired_ec: "1.19"
     paired_bios: null
-    notes: "Reported by @pmyy-wt in Issue #12 (https://github.com/YYplus/Mechrevo-BIOS/issues/12) for Jiguang X (2024), platform GMxxQxC. Contributor reports paired EC 1.19 and BIOS filename GMxxQxCN104MRO11_CAP.EXE. The MECHREVO-domain URL points to the complete ZIP package, so original_filename records that ZIP, not the reported inner EXE. Original named ZIP uploaded by the maintainer and archived without modification; equivalence to the vendor download, package contents, EC pairing, release date and flashing compatibility not independently verified."
+    notes: "@pmyy-wt linked the complete ZIP for the 2024 Jiguang X (GMxxQxC) in Issue #12 (https://github.com/YYplus/Mechrevo-BIOS/issues/12) and reported EC 1.19 and BIOS filename GMxxQxCN104MRO11_CAP.EXE."
