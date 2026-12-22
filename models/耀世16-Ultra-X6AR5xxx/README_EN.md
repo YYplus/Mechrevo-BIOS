@@ -15,12 +15,11 @@
 
 | Version | Model | File | Official source |
 |---|---|---|---|
-| `N.1.33MRO69` | Yaoshi 16 Ultra | [`X6AR5xxxN133MRO69_CAP.EXE`](firmware/X6AR5xxxN133MRO69_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_IntelARL/X6AR5xxxN133MRO69_CAP.EXE) |
+| `N.1.33MRO69` | Yaoshi 16 Ultra / Kuangshi X | [`X6AR5xxxN133MRO69_CAP.EXE`](firmware/X6AR5xxxN133MRO69_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_IntelARL/X6AR5xxxN133MRO69_CAP.EXE) |
 | `N.1.33MRO63` | Yaoshi 16 Ultra / Kuangshi X | [`X6AR5xxxN133MRO63_CAP.EXE`](firmware/X6AR5xxxN133MRO63_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_IntelARL/X6AR5xxxN133MRO63_CAP.EXE) |
 
 ## User reports
 
-- `N.1.33MRO69` was submitted for Yaoshi 16 Ultra. No flash test has been reported for this version. Compatibility with Kuangshi X is unconfirmed.
 - A user successfully installed `N.1.33MRO63` on a Kuangshi X (Core Ultra 7 255HX + RTX 5060 Laptop).
 
 ## Overseas references

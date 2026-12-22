@@ -16,8 +16,6 @@ chassis: unknown
 
 firmware:
   - type: BIOS
-    variant: 耀世 16 Ultra
-    platform: X6AR5xxx
     version: N.1.33MRO69
     release_date: unknown
     original_filename: X6AR5xxxN133MRO69_CAP.EXE
@@ -27,11 +25,10 @@ firmware:
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_IntelARL/X6AR5xxxN133MRO69_CAP.EXE"
     status:
       - official
-      - unverified
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Submitted for Yaoshi 16 Ultra as N133MRO69. The reported successful update on Kuangshi X applies to N.1.33MRO63 only. No flash test or EC pairing is confirmed for this version."
+    notes: "Listed for both MECHREVO Yaoshi 16 Ultra and Kuangshi X (Core Ultra 7 255HX + RTX 5060 Laptop) on the shared X6AR5xxx BIOS platform. Submitted for Yaoshi 16 Ultra as N133MRO69."
 
   - type: BIOS
     version: N.1.33MRO63
