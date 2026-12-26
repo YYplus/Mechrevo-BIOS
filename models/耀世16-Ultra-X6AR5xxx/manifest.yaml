@@ -45,3 +45,18 @@ firmware:
     paired_ec: unknown
     paired_bios: null
     notes: "Shared X6AR5xxx BIOS for MECHREVO Yaoshi 16 Ultra and Kuangshi X (Core Ultra 7 255HX + RTX 5060 Laptop); a successful update on the Kuangshi X configuration has been reported."
+
+  - type: BIOS
+    version: N.1.18MRO24
+    release_date: unknown
+    original_filename: X6AR5xxxN118MRO24_CAP.EXE
+    binary_path: firmware/X6AR5xxxN118MRO24_CAP.EXE
+    file_size: 9427984
+    source_type: official
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/Intel_LakeH55/X6AR5xxxN118MRO24_CAP.EXE"
+    status:
+      - official
+    tested_on: unknown
+    paired_ec: unknown
+    paired_bios: null
+    notes: "@290778367 shared the Yaoshi 16 Ultra download as N1.18MRO24 in https://github.com/YYplus/Mechrevo-BIOS/discussions/15. The official URL uses the Intel_LakeH55 directory for this X6AR5xxx release."

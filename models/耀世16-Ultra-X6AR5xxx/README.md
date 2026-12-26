@@ -8,7 +8,7 @@
 |---|---|
 | 机型 | 耀世 16 Ultra / 旷世 X（Core Ultra 7 255HX + RTX 5060 Laptop） |
 | BIOS 平台 | `X6AR5xxx` |
-| 官方驱动分类 | `GX_IntelARL` |
+| 官方驱动分类 | `GX_IntelARL`（MRO69、MRO63） / `Intel_LakeH55`（MRO24） |
 | EC | `unknown` |
 
 ## BIOS
@@ -17,6 +17,9 @@
 |---|---|---|---|
 | `N.1.33MRO69` | 耀世 16 Ultra / 旷世 X | [`X6AR5xxxN133MRO69_CAP.EXE`](firmware/X6AR5xxxN133MRO69_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_IntelARL/X6AR5xxxN133MRO69_CAP.EXE) |
 | `N.1.33MRO63` | 耀世 16 Ultra / 旷世 X | [`X6AR5xxxN133MRO63_CAP.EXE`](firmware/X6AR5xxxN133MRO63_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_IntelARL/X6AR5xxxN133MRO63_CAP.EXE) |
+| `N.1.18MRO24` | 耀世 16 Ultra / 旷世 X | [`X6AR5xxxN118MRO24_CAP.EXE`](firmware/X6AR5xxxN118MRO24_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/Intel_LakeH55/X6AR5xxxN118MRO24_CAP.EXE) |
+
+感谢 @290778367 在 [讨论 #15](https://github.com/YYplus/Mechrevo-BIOS/discussions/15) 中提供耀世 16 Ultra 的 `N.1.18MRO24` 下载链接。
 
 ## 实测与反馈
 

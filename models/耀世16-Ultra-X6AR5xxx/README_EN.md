@@ -8,7 +8,7 @@
 |---|---|
 | Models | Yaoshi 16 Ultra / Kuangshi X (Core Ultra 7 255HX + RTX 5060 Laptop) |
 | BIOS platform | `X6AR5xxx` |
-| Official driver category | `GX_IntelARL` |
+| Official driver category | `GX_IntelARL` (MRO69, MRO63) / `Intel_LakeH55` (MRO24) |
 | EC | `unknown` |
 
 ## BIOS
@@ -17,6 +17,9 @@
 |---|---|---|---|
 | `N.1.33MRO69` | Yaoshi 16 Ultra / Kuangshi X | [`X6AR5xxxN133MRO69_CAP.EXE`](firmware/X6AR5xxxN133MRO69_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_IntelARL/X6AR5xxxN133MRO69_CAP.EXE) |
 | `N.1.33MRO63` | Yaoshi 16 Ultra / Kuangshi X | [`X6AR5xxxN133MRO63_CAP.EXE`](firmware/X6AR5xxxN133MRO63_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_IntelARL/X6AR5xxxN133MRO63_CAP.EXE) |
+| `N.1.18MRO24` | Yaoshi 16 Ultra / Kuangshi X | [`X6AR5xxxN118MRO24_CAP.EXE`](firmware/X6AR5xxxN118MRO24_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/Intel_LakeH55/X6AR5xxxN118MRO24_CAP.EXE) |
+
+Thanks to @290778367 for sharing the `N.1.18MRO24` download for Yaoshi 16 Ultra in [Discussion #15](https://github.com/YYplus/Mechrevo-BIOS/discussions/15).
 
 ## User reports
 
