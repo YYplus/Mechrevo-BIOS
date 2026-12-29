@@ -4,12 +4,12 @@ manufacturer: MECHREVO
 model: 蛟龙 5
 model_aliases:
   - 蛟龙5
-platform: unknown
+platform: GM5ZGxW
 chassis: unknown
 
 firmware:
   - type: BIOS
-    version: unknown
+    version: N.1.24MRO10
     release_date: unknown
     original_filename: AfuWin64Cap124.zip
     binary_path: firmware/AfuWin64Cap124.zip
@@ -21,4 +21,4 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "The contributor identified the official ZIP as a BIOS package for MECHREVO Jiaolong 5."
+    notes: "The contributor identified the official ZIP as a BIOS package for MECHREVO Jiaolong 5. @baby170303 supplied the platform GM5ZGxW and BIOS version N.1.24MRO10 in https://github.com/YYplus/Mechrevo-BIOS/issues/16. Inspection of the archived ZIP confirmed the internal ROM filename GM5ZGxWN124MRO10.ROM."
