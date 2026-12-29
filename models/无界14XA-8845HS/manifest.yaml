@@ -5,10 +5,12 @@ model: 无界 14XA
 model_aliases:
   - 无界14XA
   - 无界 14X (Ryzen 7 8845HS)
+  - 无界 14X 暴风雪 (Ryzen 7 8745HS)
 platform: GXxHXxx
 chassis: unknown
 known_models:
   - "无界 14XA (AMD Ryzen 7 8845HS)"
+  - "无界 14X 暴风雪 (AMD Ryzen 7 8745HS)"
 
 firmware:
   - type: BIOS
@@ -41,3 +43,19 @@ firmware:
     paired_ec: unknown
     paired_bios: null
     notes: "@baby170303 shared this release for the 2024 Wujie 14X with Ryzen 7 8845HS in Issue #8 (https://github.com/YYplus/Mechrevo-BIOS/issues/8). The filename prefix is GXxHXxx."
+
+  - type: BIOS
+    version: N.1.21MRO32
+    release_date: unknown
+    original_filename: GXxHXxxN121MRO32_CAP.EXE
+    binary_path: firmware/GXxHXxxN121MRO32_CAP.EXE
+    file_size: 10880208
+    source_type: official
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/HPT_QB4/GXxHXxxN121MRO32_CAP.EXE"
+    status:
+      - official
+      - unverified
+    tested_on: unknown
+    paired_ec: unknown
+    paired_bios: null
+    notes: "@hakureiyuyuko shared the official BIOS download for Wujie 14X Blizzard with AMD Ryzen 7 8745HS in Issue #17 (https://github.com/YYplus/Mechrevo-BIOS/issues/17). The filename prefix is GXxHXxx. The original MECHREVO updater was downloaded and archived unchanged."
