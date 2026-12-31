@@ -34,7 +34,7 @@ Models are organized into seven product series. Select a model to open its direc
 
 ### 01 · Wujie Series
 
-[Wujie 14 (2026, Core Ultra 5 226V)](models/无界14-2026/), [Wujie 14XA / Wujie 14X (AMD 8845HS / 8745HS variants)](models/无界14XA-8845HS/), [Wujie 15X Pro Blizzard (AI 9 H 365)](models/无界15X-Pro-AI9H365/)
+[Wujie 14](models/无界14-2026/), [Wujie 14XA](models/无界14XA-8845HS/), [Wujie 14X](models/无界14XA-8845HS/), [Wujie 15X Pro](models/无界15X-Pro-AI9H365/)
 
 ---
 
@@ -52,7 +52,7 @@ Models are organized into seven product series. Select a model to open its direc
 
 ### 04 · Yilong Series
 
-[Yilong 15 Pro (2024)](models/GMxHGxx/)
+[Yilong 15 Pro](models/GMxHGxx/)
 
 ---
 
@@ -70,7 +70,7 @@ Models are organized into seven product series. Select a model to open its direc
 
 ### 07 · Xingyao Series
 
-[Xingyao 15 (AI 9 H 365)](models/星耀15/)
+[Xingyao 15](models/星耀15/)
 
 ## Repository layout
 

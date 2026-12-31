@@ -34,7 +34,7 @@
 
 ### 01 · 无界系列
 
-[无界 14（2026 款，酷睿 Ultra 5 226V）](models/无界14-2026/)、[无界 14XA / 无界 14X（AMD 8845HS / 8745HS 版本）](models/无界14XA-8845HS/)、[无界 15X Pro 暴风雪（AI 9 H 365）](models/无界15X-Pro-AI9H365/)
+[无界 14](models/无界14-2026/)、[无界 14XA](models/无界14XA-8845HS/)、[无界 14X](models/无界14XA-8845HS/)、[无界 15X Pro](models/无界15X-Pro-AI9H365/)
 
 ---
 
@@ -52,7 +52,7 @@
 
 ### 04 · 翼龙系列
 
-[翼龙 15 Pro（2024）](models/GMxHGxx/)
+[翼龙 15 Pro](models/GMxHGxx/)
 
 ---
 
@@ -70,7 +70,7 @@
 
 ### 07 · 星耀系列
 
-[星耀 15（AI 9 H 365）](models/星耀15/)
+[星耀 15](models/星耀15/)
 
 ## 仓库结构
 
