@@ -6,10 +6,19 @@
 
 | 平台 / 配置 | 当前已知 BIOS | EC |
 |---|---|---|
-| 2023 款 / `MRID6-23`（Ryzen 9 7945HX + RTX 4060） | `MRID6_23_V40` | `unknown` |
+| 2023 款 / `MRID6-23`（Ryzen 9 7945HX + RTX 4060） | `MRID6_23_V40` | `0.40` |
 | 2023 款 / `MRID6-23`（Ryzen 7 7745HX + RTX 4050） | `MRID6_23_C_V02`（出厂版本记录） | `MRID6ECV01` |
 | `X6DR5xxK`（2025，已知推送配置：Ryzen 9 8945HX + RTX 5070 Ti） | `N.1.49MRO58` | `unknown` |
 | 2025 款 / `X6FR55xx`（Ryzen 9 9955HX + RTX 5070 Ti） | `N.1.40MRO57` | `unknown` |
+
+### 2023 款 V33 与 V40 的 EC 版本
+
+[@Infinifar](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20916335) 提供了 V33 的官方下载链接和两版 EC 记录。该用户在 `MRID6-23`（Ryzen 9 7945HX + RTX 4060 Laptop）上从 V33 升级至 V40 后，成功启动了 Linux。
+
+| BIOS | 系统 DMI 显示的 EC 版本 | 更新包内 `BIOS.bin` 的 `ECVer` |
+|---|---|---|
+| `MRID6_23_V40` | `0.40` | `00.28.00.00` |
+| `MRID6_23_V33` | `0.33` | `00.21.00.00` |
 
 ### 2023 款 C 线 BIOS（社区芯片备份）
 
@@ -24,6 +33,7 @@
 | 平台 | 版本 | 文件 | 来源 |
 |---|---|---|---|
 | `MRID6-23`（2023） | `MRID6_23_V40` | [`MRID6_23_V40.exe`](firmware/MRID6_23_V40.exe) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2023/JL16Pro/MRID6_23_V40.exe) |
+| `MRID6-23`（2023） | `MRID6_23_V33` | [`MRID6_23_V33.exe`](firmware/MRID6_23_V33.exe) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2023/JL16Pro/MRID6_23_V33.exe) |
 | `X6DR5xxK` | `N.1.49MRO58` | [`X6DR5xxKN149MRO58_CAP.EXE`](firmware/X6DR5xxKN149MRO58_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_AMDDragon/X6DR5xxKN149MRO58_CAP.EXE) |
 | `X6DR5xxK` | `N.1.40MRO56` | [`X6DR5xxKN140MRO56_CAP.EXE`](firmware/X6DR5xxKN140MRO56_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/X6DR5xxKN140MRO56_CAP.EXE) |
 | `X6DR5xxK` | `N.1.16MRO14` | [`X6DR5xxKN116MRO14_CAP.zip`](firmware/X6DR5xxKN116MRO14_CAP.zip) | [社区 ZIP](https://github.com/user-attachments/files/36099525/X6DR5xxKN116MRO14_CAP.zip) |

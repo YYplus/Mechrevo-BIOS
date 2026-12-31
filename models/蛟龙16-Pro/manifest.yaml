@@ -29,11 +29,35 @@ firmware:
     source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2023/JL16Pro/MRID6_23_V40.exe"
     status:
-      - unverified
-    tested_on: unknown
-    paired_ec: unknown
+      - tested
+    tested_on: "2023 Jiaolong 16 Pro (MRID6-23, Ryzen 9 7945HX + RTX 4060 Laptop), reported by @Infinifar"
+    paired_ec: "0.40"
     paired_bios: null
-    notes: "MECHREVO support supplied this BIOS for the 2023 Jiaolong 16 Pro with Ryzen 9 7945HX and RTX 4060. A user reported a slower first reboot and normal subsequent reboots."
+    notes: >-
+      MECHREVO support supplied this BIOS for the 2023 Jiaolong 16 Pro with Ryzen 9 7945HX and RTX 4060. A user reported a slower first reboot and normal subsequent reboots.
+      @Infinifar upgraded from MRID6_23_V33 to MRID6_23_V40 and booted Linux successfully.
+      They reported EC 0.40 via DMI and ECVer 00.28.00.00 in the update package's BIOS.bin.
+      https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20916335
+
+  - type: BIOS
+    variant: "2023 / MRID6-23"
+    platform: MRID6-23
+    version: MRID6_23_V33
+    release_date: unknown
+    original_filename: MRID6_23_V33.exe
+    binary_path: firmware/MRID6_23_V33.exe
+    file_size: 9887771
+    source_type: official
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2023/JL16Pro/MRID6_23_V33.exe"
+    status:
+      - official
+    tested_on: unknown
+    paired_ec: "0.33"
+    paired_bios: null
+    notes: >-
+      @Infinifar shared the official download link and reported MRID6_23_V33 with EC 0.33 via DMI on a 2023 Jiaolong 16 Pro
+      (Ryzen 9 7945HX + RTX 4060 Laptop) before upgrading to V40. They reported ECVer 00.21.00.00 in the V33 update package's BIOS.bin.
+      https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20916335
 
   - type: BIOS
     variant: "2023 / MRID6-23"

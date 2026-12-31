@@ -6,10 +6,19 @@
 
 | Platform / configuration | Current known BIOS | EC |
 |---|---|---|
-| 2023 / `MRID6-23` (Ryzen 9 7945HX + RTX 4060) | `MRID6_23_V40` | `unknown` |
+| 2023 / `MRID6-23` (Ryzen 9 7945HX + RTX 4060) | `MRID6_23_V40` | `0.40` |
 | 2023 / `MRID6-23` (Ryzen 7 7745HX + RTX 4050) | `MRID6_23_C_V02` (factory version record) | `MRID6ECV01` |
 | `X6DR5xxK` (2025, known update configuration: Ryzen 9 8945HX + RTX 5070 Ti) | `N.1.49MRO58` | `unknown` |
 | 2025 / `X6FR55xx` (Ryzen 9 9955HX + RTX 5070 Ti) | `N.1.40MRO57` | `unknown` |
+
+### EC versions for the 2023 model (V33 and V40)
+
+[@Infinifar](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20916335) shared the official V33 download link and the EC readings for both versions. They successfully booted Linux after upgrading from V33 to V40 on an `MRID6-23` system with a Ryzen 9 7945HX and RTX 4060 Laptop GPU.
+
+| BIOS | EC version reported by DMI | `ECVer` in the updater's `BIOS.bin` |
+|---|---|---|
+| `MRID6_23_V40` | `0.40` | `00.28.00.00` |
+| `MRID6_23_V33` | `0.33` | `00.21.00.00` |
 
 ### 2023 C-series BIOS (community SPI backup)
 
@@ -24,6 +33,7 @@ Support separately supplied `MRID6_23_P_V39`. The update report for `MRID6_23_V4
 | Platform | Version | File | Source |
 |---|---|---|---|
 | `MRID6-23` (2023) | `MRID6_23_V40` | [`MRID6_23_V40.exe`](firmware/MRID6_23_V40.exe) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2023/JL16Pro/MRID6_23_V40.exe) |
+| `MRID6-23` (2023) | `MRID6_23_V33` | [`MRID6_23_V33.exe`](firmware/MRID6_23_V33.exe) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2023/JL16Pro/MRID6_23_V33.exe) |
 | `X6DR5xxK` | `N.1.49MRO58` | [`X6DR5xxKN149MRO58_CAP.EXE`](firmware/X6DR5xxKN149MRO58_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/GX_AMDDragon/X6DR5xxKN149MRO58_CAP.EXE) |
 | `X6DR5xxK` | `N.1.40MRO56` | [`X6DR5xxKN140MRO56_CAP.EXE`](firmware/X6DR5xxKN140MRO56_CAP.EXE) | [MECHREVO](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/X6DR5xxKN140MRO56_CAP.EXE) |
 | `X6DR5xxK` | `N.1.16MRO14` | [`X6DR5xxKN116MRO14_CAP.zip`](firmware/X6DR5xxKN116MRO14_CAP.zip) | [community ZIP](https://github.com/user-attachments/files/36099525/X6DR5xxKN116MRO14_CAP.zip) |
