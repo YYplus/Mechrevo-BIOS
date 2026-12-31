@@ -14,19 +14,16 @@
 
 | 版本 | 文件 | 来源 |
 |---|---|---|
-| `N.1.10MRO28` | [`GMxHGxxN110MRO28_CAP.EXE`](firmware/GMxHGxxN110MRO28_CAP.EXE) / [`GMxHGxxN110MRO28_CAP.zip`](firmware/GMxHGxxN110MRO28_CAP.zip)（社区 ZIP） | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxHGxxN110MRO28_CAP.EXE) / [社区 ZIP](https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip) |
-| `N.1.09MRO19` | [`GMxHGxxN109MRO19_CAP.EXE`](firmware/GMxHGxxN109MRO19_CAP.EXE) | 社区投稿 |
-| `N.1.09MRO19` | [`BIOS_N.1.09MRO19_EC_1.15.zip`](firmware/BIOS_N.1.09MRO19_EC_1.15.zip) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N.1.09MRO19_EC_1.15.zip) / [社区 ZIP](https://github.com/user-attachments/files/35846979/BIOS_N.1.09MRO19_EC_1.15.zip) |
+| `N.1.10MRO28` | [`GMxHGxxN110MRO28_CAP.EXE`](firmware/GMxHGxxN110MRO28_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxHGxxN110MRO28_CAP.EXE) |
+| `N.1.09MRO19` | [`GMxHGxxN109MRO19_CAP.EXE`](firmware/GMxHGxxN109MRO19_CAP.EXE) | [机械革命官方 ZIP](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N.1.09MRO19_EC_1.15.zip) |
 | `N.1.08MRO50` | [`GMxHGxxN108MRO50_CAP.EXE`](firmware/GMxHGxxN108MRO50_CAP.EXE) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN108MRO50_CAP.EXE) |
-| `N.1.08MRO50` | [`GMxHGxxN108MRO50_CAP.zip`](firmware/GMxHGxxN108MRO50_CAP.zip)（社区 ZIP） | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN108MRO50_CAP.EXE) / [社区 ZIP](https://github.com/user-attachments/files/35846947/GMxHGxxN108MRO50_CAP.zip) |
 | `N.1.08MRO16` | [`GMxHGxxN108MRO16_CAP.EXE`](firmware/GMxHGxxN108MRO16_CAP.EXE) | 社区投稿 |
 | `N.1.08MRO15` | [`GMxHGxxN108MRO15_CAP.EXE`](firmware/GMxHGxxN108MRO15_CAP.EXE) | 社区投稿 |
 | `N.1.08MRO14` | [`GMxHGxxN108MRO14_CAP.EXE`](firmware/GMxHGxxN108MRO14_CAP.EXE) | 社区投稿 |
 | `N.1.07MRO12` | [`GMxHGxxN107MRO12_CAP.exe`](firmware/GMxHGxxN107MRO12_CAP.exe) | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN107MRO12_CAP.EXE) |
-| `N.1.07MRO12` | [`GMxHGxxN107MRO12_CAP.zip`](firmware/GMxHGxxN107MRO12_CAP.zip)（社区 ZIP） | [机械革命官方](https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN107MRO12_CAP.EXE) / [社区 ZIP](https://github.com/user-attachments/files/35846994/GMxHGxxN107MRO12_CAP.zip) |
 | `N.1.06MRO11` | [`GMxHGxxN106MRO11_CAP.exe`](firmware/GMxHGxxN106MRO11_CAP.exe) | 社区投稿 |
 
-- [@ajszsj](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173) 提供了翼龙 15 Pro（2024）的三个早期版本和四个 ZIP 包。`N.1.10MRO28` 同时收录机械革命官方 EXE 和社区 ZIP。
+- [@ajszsj](https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173) 提供了翼龙 15 Pro（2024）的三个早期版本和四个 ZIP 包（[N.1.07MRO12](https://github.com/user-attachments/files/35846994/GMxHGxxN107MRO12_CAP.zip)、[N.1.08MRO50](https://github.com/user-attachments/files/35846947/GMxHGxxN108MRO50_CAP.zip)、[N.1.09MRO19](https://github.com/user-attachments/files/35846979/BIOS_N.1.09MRO19_EC_1.15.zip)、[N.1.10MRO28](https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip)）。每个包内仅有一个 EXE，均与表中对应的归档文件逐字节一致。
 - @xmsjx 在 [PR #13](https://github.com/YYplus/Mechrevo-BIOS/pull/13) 中提供了 7 个机械革命 MRO 版本的原始 EXE，并反馈这 7 个版本均在翼龙 15 Pro（2024，AMD 8745H + RTX 4060 Laptop GPU）上刷写成功。
 
 ## 海外参考

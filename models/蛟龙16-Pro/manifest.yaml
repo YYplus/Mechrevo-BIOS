@@ -96,7 +96,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "A 2025 Jiaolong 16 Pro with Ryzen 9 8945HX and GeForce RTX 5070 Ti received this update through Control Center."
+    notes: "@Blackstone234 reported this Control Center update for a 2025 Jiaolong 16 Pro with Ryzen 9 8945HX and GeForce RTX 5070 Ti in https://github.com/YYplus/Mechrevo-BIOS/issues/1#issuecomment-6741848173"
 
   - type: BIOS
     variant: X6DR5xxK

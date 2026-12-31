@@ -46,7 +46,7 @@ Models are organized into seven product series. Select a model to open its direc
 
 ### 03 · Jiaolong Series
 
-[Jiaolong 5](models/蛟龙5/), [Jiaolong 16K](models/蛟龙16K/), [Jiaolong 16 Pro](models/蛟龙16-Pro/), [Jiaolong 16S](models/GMxHGxx/)
+[Jiaolong 5](models/蛟龙5/), [Jiaolong 16K (15K/17K)](models/蛟龙16K/), [Jiaolong 16 Pro](models/蛟龙16-Pro/), [Jiaolong 16S](models/GMxHGxx/)
 
 ---
 
@@ -94,7 +94,9 @@ Do not modify firmware binaries before committing them.
 
 ## Submitting BIOS / EC information
 
-You are welcome to share firmware leads in [Discussions](https://github.com/YYplus/Mechrevo-BIOS/discussions). **All we need is the MECHREVO model name and either a BIOS / EC firmware download link or the firmware file itself.** Other details are optional.
+Post in [Discussions #2](https://github.com/YYplus/Mechrevo-BIOS/discussions/2) with **the MECHREVO model name and a BIOS / EC download link or file**. All other details are optional.
+
+Use [Issues](https://github.com/YYplus/Mechrevo-BIOS/issues/new/choose) for broken links, incorrect records or other repository problems. To contribute files or documentation directly, see [Contributing](CONTRIBUTING_EN.md).
 
 ## Disclaimer
 

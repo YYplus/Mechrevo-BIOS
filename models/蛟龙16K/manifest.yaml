@@ -5,7 +5,11 @@ model: 蛟龙 16K
 model_aliases:
   - 蛟龙16K
   - 蛟龙16k
-platform: unknown
+known_models:
+  - "蛟龙 16K (Ryzen 7 7735H)"
+  - "蛟龙 15K (Ryzen 7 7735H)"
+  - "蛟龙 17K (Ryzen 7 7735H)"
+platform: GMxBGxx
 chassis: unknown
 variants:
   - name: Ryzen 7 7735H (community-reported)
@@ -13,6 +17,8 @@ variants:
 
 firmware:
   - type: BIOS
+    variant: Ryzen 7 7735H (community-reported)
+    platform: GMxBGxx
     version: N.1.26MRO24
     release_date: unknown
     original_filename: BIOS_N1.26MRO24.zip
@@ -23,26 +29,9 @@ firmware:
     status:
       - unverified
     tested_on: unknown
-    paired_ec: unknown
+    paired_ec: "1.33"
     paired_bios: null
-    notes: "The official ZIP filename indicates N.1.26MRO24. The archive also includes BIOS_N1.26MRO24_EC_1.33.zip for the Ryzen 7 7735H variant."
-
-  - type: BIOS
-    variant: Ryzen 7 7735H (community-reported)
-    platform: GMxBGxx
-    version: N.1.26MRO24
-    release_date: unknown
-    original_filename: BIOS_N1.26MRO24_EC_1.33.zip
-    binary_path: firmware/BIOS_N1.26MRO24_EC_1.33.zip
-    file_size: 8953850
-    source_type: user-provided
-    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N1.26MRO24_EC_1.33.zip"
-    status:
-      - unverified
-    tested_on: unknown
-    paired_ec: unknown
-    paired_bios: null
-    notes: "The community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25) lists this download for the Ryzen 7 7735H variant of Jiaolong 16K (GMxBGxx). This ZIP filename lists EC 1.33. The archive also includes BIOS_N1.26MRO24.zip."
+    notes: "In the community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25), everything411 lists the Ryzen 7 7735H versions of Jiaolong 16K, 15K and 17K on GMxBGxx and excludes the 7435H versions. The two official ZIPs contain byte-identical GMxBGxxN126MRO24_CAP.EXE files. EC 1.33 comes from the filename BIOS_N1.26MRO24_EC_1.33.zip. Alternate download: https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N1.26MRO24_EC_1.33.zip"
 
   - type: BIOS
     variant: Ryzen 7 7735H (community-reported)
@@ -59,7 +48,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "The community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25) lists this download for the Ryzen 7 7735H variant of Jiaolong 16K (GMxBGxx)."
+    notes: "In the community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25), everything411 lists the Ryzen 7 7735H versions of Jiaolong 16K, 15K and 17K on GMxBGxx and excludes the 7435H versions."
 
   - type: BIOS
     variant: Ryzen 7 7735H (community-reported)
@@ -74,9 +63,9 @@ firmware:
     status:
       - unverified
     tested_on: unknown
-    paired_ec: unknown
+    paired_ec: "1.29"
     paired_bios: null
-    notes: "The community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25) lists this download for the Ryzen 7 7735H variant of Jiaolong 16K (GMxBGxx). The ZIP filename lists EC 1.29."
+    notes: "In the community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25), everything411 lists the Ryzen 7 7735H versions of Jiaolong 16K, 15K and 17K on GMxBGxx and excludes the 7435H versions. The ZIP filename lists EC 1.29."
 
   - type: BIOS
     variant: Ryzen 7 7735H (community-reported)
@@ -93,7 +82,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "The community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25) lists this download for the Ryzen 7 7735H variant of Jiaolong 16K (GMxBGxx)."
+    notes: "In the community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25), everything411 lists the Ryzen 7 7735H versions of Jiaolong 16K, 15K and 17K on GMxBGxx and excludes the 7435H versions."
 
   - type: BIOS
     variant: Ryzen 7 7735H (community-reported)
@@ -110,7 +99,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "The community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25) lists this download for the Ryzen 7 7735H variant of Jiaolong 16K (GMxBGxx)."
+    notes: "In the community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25), everything411 lists the Ryzen 7 7735H versions of Jiaolong 16K, 15K and 17K on GMxBGxx and excludes the 7435H versions."
 
   - type: BIOS
     variant: Ryzen 7 7735H (community-reported)
@@ -127,4 +116,4 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "The community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25) lists this download for the Ryzen 7 7735H variant of Jiaolong 16K (GMxBGxx)."
+    notes: "In the community collection (https://www.bilibili.com/opus/833970146520334360, edited 2025-01-25), everything411 lists the Ryzen 7 7735H versions of Jiaolong 16K, 15K and 17K on GMxBGxx and excludes the 7435H versions."

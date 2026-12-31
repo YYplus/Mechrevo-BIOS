@@ -24,4 +24,4 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Official MECHREVO BIOS link supplied for Kuangshi 16 Pro i9-13900HX + RTX 4060, motherboard GM6PX0X. Firmware filename prefix GMxPX7x. Binary archived in firmware/."
+    notes: "@user5758 shared the official MECHREVO BIOS link in https://github.com/YYplus/Mechrevo-BIOS/issues/1#issuecomment-6870968083 for Kuangshi 16 Pro i9-13900HX + RTX 4060, motherboard GM6PX0X. Firmware filename prefix GMxPX7x. Binary archived in firmware/."

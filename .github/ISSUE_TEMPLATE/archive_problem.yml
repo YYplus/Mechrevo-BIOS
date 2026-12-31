@@ -1,0 +1,13 @@
+name: 仓库问题反馈
+description: 反馈下载链接失效、固件归档错误或其他仓库问题
+body:
+  - type: markdown
+    attributes:
+      value: "分享 BIOS / EC 固件请前往[固件收集帖](https://github.com/YYplus/Mechrevo-BIOS/discussions/2)。"
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题描述
+      description: 请说明遇到的问题，可附上相关机型、文件名或页面链接。
+    validations:
+      required: true

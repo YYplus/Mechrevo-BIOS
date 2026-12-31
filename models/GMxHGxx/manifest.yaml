@@ -25,75 +25,7 @@ firmware:
     tested_on: unknown
     paired_ec: unknown
     paired_bios: null
-    notes: "Yilong 15 Pro (2024) and Jiaolong 16S share this release. The archive also includes the ZIP contributed by @ajszsj (https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173) at https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip."
-
-  - type: BIOS
-    variant: "翼龙 15 Pro (2024)"
-    platform: GMxHGxx
-    version: N.1.09MRO19
-    release_date: unknown
-    original_filename: BIOS_N.1.09MRO19_EC_1.15.zip
-    binary_path: firmware/BIOS_N.1.09MRO19_EC_1.15.zip
-    file_size: 9834987
-    source_type: user-provided
-    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N.1.09MRO19_EC_1.15.zip"
-    status:
-      - unverified
-    tested_on: unknown
-    paired_ec: "1.15"
-    paired_bios: null
-    notes: "@ajszsj shared the download for Yilong 15 Pro (2024) in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The maintainer archived the ZIP. Its filename lists EC 1.15. The community copy is at https://github.com/user-attachments/files/35846979/BIOS_N.1.09MRO19_EC_1.15.zip."
-
-  - type: BIOS
-    variant: "翼龙 15 Pro (2024)"
-    platform: GMxHGxx
-    version: N.1.08MRO50
-    release_date: unknown
-    original_filename: GMxHGxxN108MRO50_CAP.zip
-    binary_path: firmware/GMxHGxxN108MRO50_CAP.zip
-    file_size: 9795320
-    source_type: user-provided
-    source_url: "https://github.com/user-attachments/files/35846947/GMxHGxxN108MRO50_CAP.zip"
-    status:
-      - unverified
-    tested_on: unknown
-    paired_ec: unknown
-    paired_bios: null
-    notes: "@ajszsj shared this ZIP for Yilong 15 Pro (2024) in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The official EXE is at https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN108MRO50_CAP.EXE. @xmsjx contributed the archived EXE in https://github.com/YYplus/Mechrevo-BIOS/pull/13."
-
-  - type: BIOS
-    variant: "翼龙 15 Pro (2024)"
-    platform: GMxHGxx
-    version: N.1.07MRO12
-    release_date: unknown
-    original_filename: GMxHGxxN107MRO12_CAP.zip
-    binary_path: firmware/GMxHGxxN107MRO12_CAP.zip
-    file_size: 9791205
-    source_type: user-provided
-    source_url: "https://github.com/user-attachments/files/35846994/GMxHGxxN107MRO12_CAP.zip"
-    status:
-      - unverified
-    tested_on: unknown
-    paired_ec: unknown
-    paired_bios: null
-    notes: "@ajszsj shared this ZIP for Yilong 15 Pro (2024) in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The official EXE is at https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/YL15P/GMxHGxxN107MRO12_CAP.EXE. @xmsjx contributed the archived EXE in https://github.com/YYplus/Mechrevo-BIOS/pull/13."
-
-  - type: BIOS
-    variant: "翼龙 15 Pro (2024)"
-    platform: GMxHGxx
-    version: N.1.10MRO28
-    release_date: unknown
-    original_filename: GMxHGxxN110MRO28_CAP.zip
-    binary_path: firmware/GMxHGxxN110MRO28_CAP.zip
-    file_size: 10068909
-    source_type: user-provided
-    source_url: "https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip"
-    status:
-      - unverified
-    tested_on: unknown
-    paired_ec: unknown
-    paired_bios: null
-    notes: "@ajszsj supplied this community ZIP in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The main archive for this version is the official EXE from https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2026/BIOS/GMxHGxxN110MRO28_CAP.EXE."
+    notes: "Yilong 15 Pro (2024) and Jiaolong 16S share this release. @ajszsj shared https://github.com/user-attachments/files/35846982/GMxHGxxN110MRO28_CAP.zip in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The enclosed EXE matches the archived file byte for byte."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -127,7 +59,7 @@ firmware:
     tested_on: "Yilong 15 Pro (2024), AMD 8745H + RTX 4060 Laptop GPU (reported by @xmsjx in PR #13; see notes)"
     paired_ec: unknown
     paired_bios: null
-    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The archive also includes a community ZIP for this version."
+    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13. @ajszsj shared https://github.com/user-attachments/files/35846994/GMxHGxxN107MRO12_CAP.zip in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The enclosed EXE matches the archived file byte for byte."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -195,7 +127,7 @@ firmware:
     tested_on: "Yilong 15 Pro (2024), AMD 8745H + RTX 4060 Laptop GPU (reported by @xmsjx in PR #13; see notes)"
     paired_ec: unknown
     paired_bios: null
-    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The archive also includes a community ZIP for this version."
+    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13. @ajszsj shared https://github.com/user-attachments/files/35846947/GMxHGxxN108MRO50_CAP.zip in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The enclosed EXE matches the archived file byte for byte."
 
   - type: BIOS
     variant: "翼龙 15 Pro (2024)"
@@ -206,10 +138,10 @@ firmware:
     binary_path: firmware/GMxHGxxN109MRO19_CAP.EXE
     file_size: 10555392
     source_type: user-provided
-    source_url: "https://github.com/YYplus/Mechrevo-BIOS/pull/13"
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/MECHREVO2024/BIOS/BIOS_N.1.09MRO19_EC_1.15.zip"
     status:
       - unverified
     tested_on: "Yilong 15 Pro (2024), AMD 8745H + RTX 4060 Laptop GPU (reported by @xmsjx in PR #13; see notes)"
-    paired_ec: unknown
+    paired_ec: "1.15"
     paired_bios: null
-    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The separate BIOS_N.1.09MRO19_EC_1.15.zip lists EC 1.15 in its filename."
+    notes: "@xmsjx contributed the EXE and reported the flash result in https://github.com/YYplus/Mechrevo-BIOS/pull/13. The official ZIP BIOS_N.1.09MRO19_EC_1.15.zip identifies EC 1.15 and contains only the archived EXE. @ajszsj shared https://github.com/user-attachments/files/35846979/BIOS_N.1.09MRO19_EC_1.15.zip in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20126173. The enclosed EXE matches the archived file byte for byte."

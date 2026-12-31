@@ -2,18 +2,10 @@
 
 [简体中文](CONTRIBUTING.md) | [English](CONTRIBUTING_EN.md)
 
-Contributions of MECHREVO BIOS / EC firmware and model information are welcome.
+Share firmware in [Discussions #2](https://github.com/YYplus/Mechrevo-BIOS/discussions/2). Include **the MECHREVO model name and a BIOS / EC download link or file**. Version, platform, source and EC details are optional.
 
-For new firmware, provide as much of the following as possible:
+Report broken links, incorrect records and other repository problems in [Issues](https://github.com/YYplus/Mechrevo-BIOS/issues/new/choose).
 
-- exact model;
-- BIOS / EC version;
-- original filename;
-- official MECHREVO download URL;
-- applicable model year or platform;
-- known EC pairing information;
-- the original official firmware file.
+## Pull requests
 
-Official firmware binaries may be committed directly under the matching model/platform `firmware/` directory. Preserve the original vendor filename.
-
-Use `unknown` for missing values in `manifest.yaml`.
+To contribute directly, place the original firmware in the matching model or platform's `firmware/` directory. Preserve its filename and capitalization. Update both model READMEs and `manifest.yaml`. Use `unknown` for missing values. See the [metadata guide](docs/metadata.md).

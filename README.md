@@ -46,7 +46,7 @@
 
 ### 03 · 蛟龙系列
 
-[蛟龙 5](models/蛟龙5/)、[蛟龙 16K](models/蛟龙16K/)、[蛟龙 16 Pro](models/蛟龙16-Pro/)、[蛟龙 16S](models/GMxHGxx/)
+[蛟龙 5](models/蛟龙5/)、[蛟龙16K（15K/17K）](models/蛟龙16K/)、[蛟龙 16 Pro](models/蛟龙16-Pro/)、[蛟龙 16S](models/GMxHGxx/)
 
 ---
 
@@ -94,7 +94,9 @@ BIOS / EC 固件统一保存在各条目的 `firmware/` 目录中，并保留机
 
 ## 提交新的 BIOS / EC 信息
 
-欢迎通过 [Discussions 讨论区](https://github.com/YYplus/Mechrevo-BIOS/discussions) 提交固件线索。**只需提供机械革命机型名称，以及 BIOS / EC 固件下载链接或固件文件即可**；其他信息不作强制要求，有的话可以一并补充。
+请在 [固件收集帖](https://github.com/YYplus/Mechrevo-BIOS/discussions/2) 留言，**只需提供机械革命机型名称，以及 BIOS / EC 下载链接或固件文件**。其他信息可选。
+
+失效链接、归档错误等仓库问题请通过 [Issues](https://github.com/YYplus/Mechrevo-BIOS/issues/new/choose) 反馈。直接贡献固件或文档请参阅[贡献说明](CONTRIBUTING.md)。
 
 ## 免责声明
 
