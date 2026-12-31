@@ -16,8 +16,8 @@ firmware:
     version: EM_LNL326_V1.0.25
     release_date: unknown
     original_filename: WUJIESeries-Lark4_LNL326_OPS_MPS.exe
-    binary_path: unknown
-    file_size: unknown
+    binary_path: firmware/WUJIESeries-Lark4_LNL326_OPS_MPS.exe
+    file_size: 32184664
     source_type: user-provided
     source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/WJ_142026/WUJIESeries-Lark4_LNL326_OPS_MPS.exe"
     status:
