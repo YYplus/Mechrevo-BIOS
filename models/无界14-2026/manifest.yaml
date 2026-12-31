@@ -1,0 +1,28 @@
+schema_version: 1
+
+manufacturer: MECHREVO
+model: "无界 14 2026"
+model_aliases:
+  - "无界14 2026"
+platform: unknown
+chassis: unknown
+variants:
+  - name: "Intel Core Ultra 5 226V"
+    platform: unknown
+
+firmware:
+  - type: BIOS
+    variant: "Intel Core Ultra 5 226V"
+    version: EM_LNL326_V1.0.25
+    release_date: unknown
+    original_filename: WUJIESeries-Lark4_LNL326_OPS_MPS.exe
+    binary_path: unknown
+    file_size: unknown
+    source_type: user-provided
+    source_url: "https://driver.mechrevo.com/d.mechrevo.com/driver/BIOS/WJ_142026/WUJIESeries-Lark4_LNL326_OPS_MPS.exe"
+    status:
+      - unverified
+    tested_on: unknown
+    paired_ec: "01.16"
+    paired_bios: null
+    notes: "@missfate233 shared the MECHREVO support link and reported BIOS EM_LNL326_V1.0.25 and EC 01.16 for the Intel Core Ultra 5 226V configuration in https://github.com/YYplus/Mechrevo-BIOS/discussions/2#discussioncomment-20937694"
